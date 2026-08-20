@@ -248,9 +248,9 @@ licensed.
 
 **Adapted ideas — with thanks.** The two mechanisms that give this skill its shape — pairing a
 tell-by-tell rewrite with a *scored* self-audit loop, and the six dimensions used to score it —
-are adapted from [`humanizalo`](https://github.com/jeremidelacruz/humanizalo) (MIT, Copyright ©
-2026 Hainrixz), which demonstrates both well and is worth installing if you want a deeper
-English pattern library than the one here. MIT is compatible with this repo's licence. The
+are adapted from [`humanizalo`](https://github.com/Hainrixz/humanizalo) by Hainrixz (MIT,
+Copyright © 2026 Hainrixz), which demonstrates both well and is worth installing if you want a
+deeper English pattern library than the one here. MIT is compatible with this repo's licence. The
 taxonomy in this skill was written from scratch rather than translated from theirs: different
 categories, different IDs, different examples, and a Spanish section they do not cover. The
 credit is for the ideas, which are theirs.

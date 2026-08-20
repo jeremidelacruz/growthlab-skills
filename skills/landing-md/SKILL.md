@@ -190,4 +190,4 @@ GrowthLab-original text. While writing our internal landing tooling we studied a
 typography decision databases, **impeccable** (Apache 2.0) for its anti-slop HTML production
 standards, and **huashu-design** by alchaincyf (MIT) for its self-contained HTML craft.
 The copy gate pairs with **`humanize-copy`** (this repo), whose scored audit loop is itself
-adapted from **humanizalo** (github.com/jeremidelacruz/humanizalo, MIT).
+adapted from **humanizalo** by Hainrixz (github.com/Hainrixz/humanizalo, MIT).
