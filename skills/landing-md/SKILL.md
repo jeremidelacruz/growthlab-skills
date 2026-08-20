@@ -21,7 +21,8 @@ license: MIT
 
 > **Purpose:** Produce the page your ad clicks deserve to land on. `product-marketing.md`
 > gives the words, `design.md` gives the look — this skill turns both into one
-> `index.html` you can host anywhere (VBOUT, WordPress, Netlify, a plain server), with the
+> `index.html` you can host anywhere — a marketing platform, a CMS, a static host, a plain
+> server — with the
 > lead form where it converts and a QA gate before any paid traffic touches it.
 
 **Dependencies: none.** This skill does not call other skills. Everything it needs is inline.
@@ -124,14 +125,14 @@ Spain-isms, no unadapted anglicisms).
 
 ### Step 4 — Hero image
 
-- **Default: Pexels** (free, commercial use permitted, no attribution required). If the Pexels
-  MCP is connected, search from Claude; otherwise pexels.com works. Search in English; pick an
-  image that matches the ad creative so the visual promise carries through.
+- **Default: a free stock library** that permits commercial use without attribution. Search in
+  English; pick an image that matches the ad creative so the visual promise carries through.
+  Check the licence before you ship — "free" and "free for commercial use" are not the same thing.
 - **Better than stock:** a real photo of you, your product, or your work. Real beats pretty.
 - **Specs:** WebP (or AVIF), hero ≤200KB, explicit `width`/`height` attributes,
   `loading="eager"` on the hero, `loading="lazy"` on everything below the fold.
-- If you hold a paid stock subscription (Envato Elements etc.), its assets are licensed to
-  YOUR account — fine on your own pages, never redistributed as raw files.
+- If you hold a paid stock subscription, its assets are licensed to YOUR account — fine on your
+  own pages, never redistributed as raw files or handed to a third party.
 
 ### Step 5 — Build one `index.html`
 
@@ -168,7 +169,7 @@ Build rules, in order of importance:
 
 ### Step 7 — Publish and wire
 
-Host the file (VBOUT custom page, WordPress, Netlify, any static host). Then wire the
+Host the file anywhere that serves static HTML. Then wire the
 conversion: one well-built form-submit trigger in Google Tag Manager can feed Meta and Google
 at the same time — set it up once, verify it in both platforms, and only then activate spend.
 

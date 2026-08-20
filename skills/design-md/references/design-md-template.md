@@ -1,6 +1,10 @@
 # `design.md` template
 
-Two parts: a blank template to copy, then a filled neutral example.
+Two parts: a blank template to copy, then a filled example.
+
+> The filled example is GrowthLab's own `design.md`, published as a worked reference so you can
+> see what a finished one looks like — including how derived values get marked. **Copy the blank
+> template, not the example.** Its palette and typefaces belong to GrowthLab.
 
 > GrowthLab-original content. MIT licensed (see repo `LICENSE`).
 

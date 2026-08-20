@@ -1,64 +1,84 @@
 # Cómo instalar / How to install
 
-## Opción 1: Copiar skills a tu proyecto
+Las cinco skills de este repo son autocontenidas: un `SKILL.md` y, cuando aplica, una carpeta
+`references/`. No dependen unas de otras ni de nada externo.
 
-1. Clona este repo:
-   ```bash
-   git clone https://github.com/growthlab-mx/growthlab-skills.git
-   ```
-
-2. Copia la skill que quieras al directorio de skills de tu proyecto:
-   ```bash
-   cp -r growthlab-skills/skills/gl-* ~/.claude/skills/
-   ```
-
-3. En Claude Code, invoca la skill:
-   ```
-   /gl-example-competitive-snapshot
-   ```
-
-## Option 2: Add as a Claude Code plugin
-
-1. In Claude Code, run:
-   ```
-   /plugins add growthlab-skills
-   ```
-
-2. Select the skills you want from the GrowthLab library.
+*All five skills in this repo are self-contained: one `SKILL.md` plus a `references/` folder
+where applicable. They do not depend on each other or on anything external.*
 
 ---
 
-# El método GrowthLab / The GrowthLab Method
+## Instalación / Install
 
-## Curamos, no reconstruimos
+**1. Clona el repo.**
 
-We evaluate 180+ existing skills, keep the ones that work in real paid-media workflows, and share them openly.
+```bash
+git clone https://github.com/jeremidelacruz/growthlab-skills.git
+```
 
-**Our approach:**
-- Battle-tested in client work (Google Ads, Meta Ads, VBOUT, Oviond).
-- Specific deliverables (decks, reports, briefs) — not generic commentary.
-- Shareable and on-brand (Spanish language, Tech Blue #1161EE).
+**2. Copia la skill que quieras.** Para un solo proyecto:
 
-## Entrégables impulsados por marca
+```bash
+cp -r growthlab-skills/skills/design-md .claude/skills/design-md
+```
 
-Every deliverable reflects GrowthLab's identity:
-- **Language:** Spanish (Mexico) for client-facing work.
-- **Brand:** Tech Blue (#1161EE) primary color; humanist sans font.
-- **Format:** Markdown, PPTX, DOCX, or HTML — production-ready.
+Para tenerla disponible en todos tus proyectos:
 
-## Fork, merge, ship
+```bash
+cp -r growthlab-skills/skills/design-md ~/.claude/skills/design-md
+```
 
-GrowthLab skills build on community foundations (`competitor-profiling`, `ads`, etc.) and add our proprietary process layer.
+**3. Reinicia Claude Code** para que cargue la skill.
 
-Use these skills as starting points for your own agency:
-1. Fork the repo.
-2. Add your brand tokens and deliverable templates.
-3. Customize the skill logic to match your process.
-4. Deploy to your team.
+**4. Invócala** escribiendo `/design-md`, o simplemente describe la tarea: las frases de
+activación de cada skill hacen match solas.
+
+---
+
+## Las skills / The skills
+
+| Skill | Qué hace |
+|---|---|
+| `product-marketing-md` | Convierte lo que sabes de tu producto y tu cliente en un `product-marketing.md` que cualquier LLM lee antes de escribir. |
+| `design-md` | Convierte un manual de identidad (PDF, sitio vivo, imágenes) en un `design.md` verificable, más un `design-tokens.json` opcional. |
+| `landing-md` | Construye una landing completa en un solo `index.html` a partir de los dos archivos de contexto. |
+| `humanize-copy` | Reescribe texto redactado por un modelo para que lea como si lo hubiera escrito una persona. |
+| `social-calendar` | Convierte un mes, tus canales y unos temas en un paquete de contenido terminado. |
+
+Detalle de cada una en [`../skills/README.md`](../skills/README.md).
+
+---
+
+## Por qué funcionan juntas / Why they work together
+
+La mayoría de la gente usa IA para marketing pegando un prompt en un chat y esperando lo mejor.
+El problema no es el prompt: es que el modelo no sabe nada de tu negocio ni de tu marca.
+
+Estas skills existen para arreglar eso. `product-marketing.md` es la mitad de **negocio** de tu
+contexto (qué vendes, a quién, por qué te compran). `design.md` es la mitad **visual** (cómo te
+ves y cómo suenas). Con esos dos archivos en el proyecto, `landing-md` construye una página que
+ya viene en tu marca y con tu mensaje, `humanize-copy` revisa que nada suene a máquina, y
+`social-calendar` planea el mes sin que tengas que recordarle a quién le hablas.
+
+Un renglón en tu `CLAUDE.md` — *"antes de cualquier tarea creativa, lee `design.md` y síguelo"* —
+es lo que convierte "hazlo on-brand" en una regla que el modelo puede verificar contra sí mismo.
+
+---
+
+## Contribuir / Contributing
+
+¿Encontraste un error, o crees que algo necesita corrección de atribución? Abre un issue o
+escríbenos.
 
 ---
 
 ## Contacto / Contact
 
-- Website: [growthlab.mx](https://growthlab.mx)
-- Email: hola@growthlab.mx
+- Web: [growthlab.mx](https://growthlab.mx)
+- Correo: hola@growthlab.mx
+
+---
+
+## Licencia / License
+
+MIT — ver [`../LICENSE`](../LICENSE).
