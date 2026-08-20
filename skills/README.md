@@ -10,6 +10,9 @@ GrowthLab-original skills — each one self-contained, MIT-licensed, and safe to
 |---|---|---|
 | `product-marketing-md` | Turn scattered knowledge about your product and your customer into a `product-marketing.md` context file any LLM reads before it writes ads, copy, emails, or posts. Interviews you (or auto-drafts from your site/repo), captures verbatim customer language, and enforces one rule: no invented numbers. Pairs with `design-md`. | [product-marketing-md/SKILL.md](product-marketing-md/SKILL.md) |
 | `design-md` | Convert a brand identity source — PDF manuals + live sites + W3C tokens — into a `design.md` rules file any LLM can read and verify itself against, plus an optional DTCG `design-tokens.json`. Extracts exact hex values and real embedded font names even from vectorized PDFs. | [design-md/SKILL.md](design-md/SKILL.md) |
+| `landing-md` | Build a complete, self-contained landing page (one `index.html`) from your two context files: conversion copy with message match, your brand rules applied, hero image sourced, mobile-first, plus a pre-launch QA gate. | [landing-md/SKILL.md](landing-md/SKILL.md) |
+| `humanize-copy` | Rewrite AI-drafted text so it reads like a person wrote it: 28 tells across five categories, a rewrite pass, a voice pass, and a six-dimension score with a loop until it passes. English-first, with a Spanish section. | [humanize-copy/SKILL.md](humanize-copy/SKILL.md) |
+| `social-calendar` | Turn a month, your channels and a few topics into a finished content package: pillars, dated calendar, ready-to-publish copy per format, a visual brief per piece, and a QA pass. One markdown file. | [social-calendar/SKILL.md](social-calendar/SKILL.md) |
 
 ---
 
