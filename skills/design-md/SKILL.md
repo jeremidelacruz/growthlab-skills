@@ -376,7 +376,7 @@ Do this when the user asks for tokens, when the output feeds a codebase/design s
 
 **Layer the tokens — primitive → semantic → component.** This is the part that makes the file worth emitting instead of a flat colour list:
 
-- **Primitive** (raw values): `color.blue.500 = #1161EE`. Named by what it *is*.
+- **Primitive** (raw values): `color.blue.500 = #2563EB`. Named by what it *is*.
 - **Semantic** (roles, referencing primitives): `color.text.brand = {color.blue.500}`. Named by what it's *for*. DTCG aliases use `{dot.path}` in braces as the `$value`.
 - **Component** (specific slots, referencing semantic): `button.background = {color.text.brand}`.
 
