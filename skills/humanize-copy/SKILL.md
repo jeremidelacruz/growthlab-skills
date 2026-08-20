@@ -1,7 +1,7 @@
 ---
 name: humanize-copy
 description: >
-  Rewrite AI-drafted text so it reads like a person wrote it. Detects 28 machine-writing
+  Rewrite AI-drafted text so it reads like a person wrote it. Detects the 16 most common machine-writing
   tells across five categories (inflation, vocabulary, structure, formatting, assistant
   artifacts), rewrites them out, puts a voice back in, then scores the result on six
   dimensions and loops until it passes.
@@ -38,7 +38,7 @@ Five skills. Two of them write a context file; the other three read it.
 | `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
 | `design-md` | `design.md` — how you look and how you sound | — |
 | `landing-md` | one self-contained `index.html` landing page | both files |
-| `social-calendar` | a month of finished social content | both files |
+| `social-calendar` | two weeks of finished social content | both files |
 | `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
 
 **Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
@@ -72,7 +72,7 @@ the words your customers actually use. If it does not, ask three questions befor
 who reads this, what should they feel, and what is the one thing they should do. A rewrite
 without those is a guess.
 
-**Step 2 — Scan.** Walk the 28 tells below and flag every hit with its ID. Do not fix while you
+**Step 2 — Scan.** Walk the 16 tells below and flag every hit with its ID. Do not fix while you
 scan; a full list first stops you from rewriting the same sentence three times.
 
 **Step 3 — Rewrite.** Remove every flagged tell. Where a sentence exists only to set up the
@@ -86,19 +86,17 @@ fails, hand it back flagged rather than pretending it passed.
 
 ---
 
-## The 28 tells
+## The 16 tells
+
+The ones that show up most. They are not the whole list — see "What this skill does not do".
 
 ### A. Inflation — saying more than you know
 
 | ID | Tell | What it looks like |
 |----|------|--------------------|
 | T01 | Manufactured significance | "a pivotal moment", "marks a turning point", "plays a vital role", "stands as a testament to" |
-| T02 | Borrowed authority | Naming outlets, institutions or studies without citing what any of them actually said |
-| T03 | Participle padding | "showcasing", "highlighting", "underscoring", "reflecting", "symbolizing" — analysis-shaped words carrying no analysis |
-| T04 | Brochure adjectives | "innovative", "robust", "seamless", "cutting-edge", "vibrant", "world-class" |
-| T05 | The challenges paragraph | "Despite the challenges, X continues to thrive" — a shape with no content in it |
-| T06 | The bright-future close | "The future looks promising", "Exciting times ahead", "poised for growth" |
-| T07 | Vague declaratives | "The stakes are high", "The implications are significant", "The reasons are structural" |
+| T02 | Brochure adjectives | "innovative", "robust", "seamless", "cutting-edge", "vibrant", "world-class" |
+| T03 | Vague declaratives and formula closings | "The stakes are high", "The implications are significant" · "The future looks promising", "Exciting times ahead" |
 
 **Fix:** replace with a specific fact, a named source, or a mechanism you can explain. If you
 cannot be specific, cut the sentence — a vaguer sentence in its place is not a fix.
@@ -111,42 +109,34 @@ cannot be specific, cut the sentence — a vaguer sentence in its place is not a
 
 | ID | Tell | Replace with |
 |----|------|--------------|
-| T08 | Model vocabulary | delve → look at · leverage/utilize → use · foster → build · enhance → improve · comprehensive → full · crucial/pivotal → important · landscape/realm → field · intricate → complex · garner → get · showcase → show · testament → proof · tapestry → (cut) |
-| T09 | Avoiding "is" and "has" | serves as / stands as / functions as / represents → **is** · boasts / features / is home to → **has** |
-| T10 | Adverb pile-up | really, very, truly, genuinely, literally, fundamentally, deeply, simply, actually, basically, ultimately, notably, arguably → cut. Read the sentence without it; if the meaning holds, leave it out |
-| T11 | Office jargon | deep dive → close look · circle back → follow up · lean into → commit to · move the needle → change the outcome · low-hanging fruit → quick wins · best practices → what works · stakeholders → name them |
-| T12 | Absolutes | every, always, never, everyone, nobody → most, rarely, or the specific case you mean |
-| T13 | Compound-adjective clusters | data-driven, results-oriented, best-in-class, mission-critical, end-to-end. One or two is fine; three in a paragraph is a signature |
+| T04 | Model vocabulary | delve → look at · leverage/utilize → use · foster → build · enhance → improve · comprehensive → full · crucial/pivotal → important · landscape/realm → field · intricate → complex · showcase → show · testament → proof |
+| T05 | Avoiding "is" and "has" | serves as / stands as / functions as / represents → **is** · boasts / features / is home to → **has** |
+| T06 | Adverb pile-up | really, very, truly, genuinely, literally, fundamentally, deeply, simply, actually, basically, ultimately, notably → cut. Read the sentence without it; if the meaning holds, leave it out |
+| T07 | Office jargon | deep dive → close look · circle back → follow up · lean into → commit to · move the needle → change the outcome · best practices → what works · stakeholders → name them |
 
 ### C. Structure — the shapes
 
 | ID | Tell | Fix |
 |----|------|-----|
-| T14 | The reversal | "It's not X. It's Y." / "The question isn't X, it's Y" → say Y. The negation of X adds nothing and the reader saw it coming |
-| T15 | The runway | "Not a tool. Not a platform. A partner." → say the last one |
-| T16 | Fragments for weight | "One word: trust." / "That's it. That's the strategy." → complete sentences. If the idea needs fragments to feel important, it isn't |
-| T17 | Announcing instead of saying | "Here's what I mean:", "Think about it:", "What if I told you…" → make the point |
-| T18 | Things doing human verbs | "the data tells us", "the market rewards", "the culture shifts" → name the person, or use "you" |
-| T19 | Documentary voice | "People tend to…", "There's a tendency to…", "Nobody designed this." → put the reader in the room |
-| T20 | Passive voice | "Mistakes were made", "It is believed that" → find the actor and put them first |
-| T21 | Not only… but also | "It's not just X; it's Y" / "More than X, it's Y" → lead with Y |
-| T22 | Forced threes | "clear, concise and compelling" — three bullets where two are honest. Two beat three, unless the three are real |
-| T23 | Synonym cycling | city → metropolis → urban center across three sentences. Repeat the noun or use "it" |
-| T24 | Fake ranges | "from startups to enterprises", "from planning to execution" → describe the case you actually mean |
-| T25 | Metronome rhythm | Three sentences in a row within a few words of the same length; every paragraph ending on a short punchy line. Vary it on purpose |
+| T08 | The reversal | "It's not X. It's Y." / "The question isn't X, it's Y" → say Y. The negation of X adds nothing and the reader saw it coming |
+| T09 | Announcing instead of saying | "Here's what I mean:", "Think about it:", "What if I told you…" → make the point |
+| T10 | Things doing human verbs | "the data tells us", "the market rewards", "the culture shifts" → name the person, or use "you" |
+| T11 | Passive voice | "Mistakes were made", "It is believed that" → find the actor and put them first |
+| T12 | Metronome rhythm | Three sentences in a row within a few words of the same length; every paragraph ending on a short punchy line. Vary it on purpose |
 
 ### D. Formatting
 
 | ID | Tell | Rule |
 |----|------|------|
-| T26 | Em dash habit, bold habit, emoji habit | Em dashes sparingly and never in chains. Bold one idea per section at most, and never as a "**Term:** explanation" list running down the page. No decorative emoji unless the channel genuinely calls for it. Headings in sentence case, not Title Case |
+| T13 | Em dash, bold, emoji and Title Case habits | Em dashes sparingly, never in chains. Bold one idea per section at most, and never as a "**Term:** explanation" list running down the page. No decorative emoji unless the channel calls for it. Headings in sentence case |
 
 ### E. Assistant artifacts
 
 | ID | Tell | Examples |
 |----|------|----------|
-| T27 | Chat residue | "I hope this helps!", "Let me know if you need anything", "Great question!", "Of course!", "Feel free to…", "As of my last update", "Based on available information" |
-| T28 | Throat-clearing, crutches and meta-commentary | "Here's the thing:", "Let's be honest:", "The truth is" · "Let that sink in.", "Read that again.", "Full stop." · "In this section we'll…", "As we'll see…", "Spoiler:" · stacked hedges: "it could potentially possibly be argued that it might" |
+| T14 | Chat residue | "I hope this helps!", "Let me know if you need anything", "Great question!", "Feel free to…", "As of my last update" |
+| T15 | Throat-clearing and emphasis crutches | "Here's the thing:", "Let's be honest:", "The truth is" · "Let that sink in.", "Read that again.", "Full stop." |
+| T16 | Stacked hedges | "it could potentially possibly be argued that it might" → pick a position, or use one honest qualifier |
 
 **Fix for D and E:** delete. All of it. None of it survives contact with a human editor.
 
@@ -154,20 +144,15 @@ cannot be specific, cut the sentence — a vaguer sentence in its place is not a
 
 ## Beyond English
 
-The tells above are English-shaped. Other languages have their own, and translating the list
-does not catch them. Spanish, as the example this skill was built against:
+The tells above are English-shaped, and translating the list does not catch what another
+language does on its own. Spanish, as the example this skill was built against:
 
 | Tell | Note |
 |------|------|
-| Impersonal `se` | "se recomienda", "se sugiere", "se llevó a cabo" → "te recomendamos", "hicimos". This is Spanish's version of passive voice and it is the single most common structural tell |
-| Filler openers | "en el mundo actual", "hoy en día", "cabe destacar que", "es importante mencionar que", "en conclusión", "sin duda alguna" → cut every one |
-| Filler verbs | "potenciar", "optimizar", "maximizar", "impulsar" used as decoration → the concrete verb |
+| Impersonal `se` | "se recomienda", "se sugiere", "se llevó a cabo" → "te recomendamos", "hicimos". Spanish's version of passive voice, and the most common structural tell |
+| Filler openers | "en el mundo actual", "hoy en día", "cabe destacar que", "en conclusión", "sin duda alguna" → cut every one |
 | Adjective doublets | "clara y concisa", "rápida y eficiente", "simple y sencillo" → keep one; the second never adds information |
 | Title Case in headings | An English convention that does not exist in Spanish, so it reads as machine-translated |
-| Adverbs | Kill the `-mente` intensifier pile (realmente, verdaderamente, sumamente). Keep short adverbs that carry meaning (`ya`, `apenas`, `casi`) — they are structural, not filler |
-
-Working in another language: build the equivalent list before you rewrite. Ask what that
-language does that English does not, and check for those.
 
 ---
 
@@ -215,7 +200,7 @@ A rule with no off-switch will eventually ruin something good.
   label or a legal line. Microcopy has no room for personality.
 - **One honest hedge survives.** In a report or an analysis, overstating certainty to score
   higher on Directness is worse than qualifying accurately.
-- **Repetition is often correct.** Repeating the right noun beats cycling synonyms (T23). Do
+- **Repetition is often correct.** Repeating the right noun beats reaching for a synonym. Do
   not "fix" a repeat that was doing its job.
 
 ---
@@ -245,7 +230,7 @@ Directness 8 · Rhythm 7 · Trust 8 · Authenticity 7 · Density 8 · Voice 7 �
 > comprehensive data-driven strategies. It's not just about running ads — it's about fostering
 > meaningful connections. The results speak for themselves, and the future looks bright.
 
-Tells: T01, T04, T08 (×3), T13, T14, T26, T06, and not one checkable fact in fifty words.
+Tells: T01, T03, T04 (×3), T08, T13, and not one checkable fact in fifty words.
 
 **After**
 
@@ -260,9 +245,33 @@ tomorrow.
 
 ---
 
+## What this skill does not do
+
+It cleans **one text at a time**, against the sixteen most common tells. Deliberately, it stops
+there:
+
+- **It is not the whole list.** The tells here are the frequent ones. Others — borrowed
+  authority, forced threes, synonym cycling, fake ranges, negative listing, meta-commentary —
+  are real and this skill will walk past them.
+- **It does not check a batch.** Ten captions can each pass on their own while the set is
+  unusable, because six of them open the same way. Reviewing one piece at a time cannot see it.
+- **It has no format awareness.** A 40-character ad headline and a blog paragraph get the same
+  advice here, and they should not: "vary your rhythm, let some mess in" ruins a headline.
+- **It has no locale rules.** It will not catch a Spain-ism in Mexican copy, a currency symbol
+  from the wrong market, or a date in the wrong format.
+- **It does not verify truth.** It flags a hyped claim as hype; it cannot tell you whether the
+  number in your draft is real.
+- **It does not measure.** The score is a judgment call, self-reported. Nothing counts anything.
+
+A score is not proof. If you need copy that holds up across a whole campaign — every piece, in
+one voice, in one market, with every claim standing — that is a different kind of work than
+fixing a paragraph.
+
+---
+
 ## References & credits
 
-**No third-party skill, framework or copyrighted text is reproduced here.** The 28-tell
+**No third-party skill, framework or copyrighted text is reproduced here.** The 16-tell
 taxonomy, its groupings, the wording throughout and the examples are GrowthLab-original, MIT
 licensed.
 

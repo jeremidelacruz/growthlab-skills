@@ -34,7 +34,7 @@ Five skills. Two of them write a context file; the other three read it.
 | `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
 | `design-md` | `design.md` — how you look and how you sound | — |
 | `landing-md` | one self-contained `index.html` landing page | both files |
-| `social-calendar` | a month of finished social content | both files |
+| `social-calendar` | two weeks of finished social content | both files |
 | `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
 
 **Nothing here calls anything else.** Every skill runs alone: when a context file is missing it

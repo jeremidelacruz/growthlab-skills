@@ -1,13 +1,13 @@
 ---
 name: social-calendar
 description: >
-  Turn a month, a set of channels and a handful of topics into a complete social content
-  package: four content pillars, a dated calendar, ready-to-publish copy for every piece
-  (feed posts, carousels, short-form video scripts, stories, LinkedIn), a visual brief per
-  piece, and a QA pass before anything is scheduled. Output is one markdown file.
-  Triggers on: "plan my social content", "content calendar for next month", "write my
-  social posts", "editorial calendar", "monthly content plan", "calendario de contenido",
-  "planea mis publicaciones", "posts del mes", "contenido para redes", "guión de reel".
+  Plan and write two weeks of social content for one channel: four content pillars, a dated
+  calendar, and ready-to-publish copy for feed posts and carousels, with a short check before
+  anything is scheduled. Output is one markdown file.
+  Triggers on: "plan my social content", "content calendar", "write my social posts",
+  "editorial calendar", "two weeks of content", "calendario de contenido",
+  "planea mis publicaciones", "posts para redes", "contenido para dos semanas".
+  A starter plan, not a full content operation — see "What this skill does not do".
   Self-contained: no other skills required.
 version: 1.0.0
 author: GrowthLab (growthlab.mx)
@@ -18,9 +18,9 @@ license: MIT
 
 > GrowthLab-original content. MIT licensed (see repo `LICENSE`).
 
-> **Purpose:** Produce a month of social content in one pass, as a single file you can hand to
-> whoever schedules it. Not ideas — finished copy, with the visual each piece needs described
-> well enough that a designer can build it without asking you anything.
+> **Purpose:** Get two weeks of finished social content out of your head and into a file — not
+> a list of topics someone still has to write, but captions you can paste. One channel, two
+> formats, done in one sitting.
 
 **Dependencies: none.** Everything is inline. It reads `product-marketing.md` (audience, offer,
 customer language) and `design.md` (visual rules) when they exist, and asks instead when they
@@ -38,26 +38,28 @@ Five skills. Two of them write a context file; the other three read it.
 | `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
 | `design-md` | `design.md` — how you look and how you sound | — |
 | `landing-md` | one self-contained `index.html` landing page | both files |
-| `social-calendar` | a month of finished social content | both files |
+| `social-calendar` | two weeks of finished social content | both files |
 | `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
 
 **Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
 asks you instead, and says what it had to assume. The files are what make the answers specific
 rather than generic — write them once and every other skill in the set gets sharper.
 
-**You are here: `social-calendar`** — it reads both files. `product-marketing.md` decides the copy, `design.md` decides the visual briefs.
+**You are here: `social-calendar`** — it reads both files. `product-marketing.md` decides the copy, `design.md` decides how the images should look.
 
 ---
 
 ## Why this works
 
-Most content calendars die for one of two reasons. Either they are a list of topics that
-someone still has to write, so nothing ships. Or they are written one post at a time over three
-weeks, so the voice drifts and the fourth week sounds like a different company.
+Most content plans die one of two ways. Either they are a list of topics that someone still has
+to turn into posts, so nothing ships. Or they get written one post at a time over three weeks,
+so the voice drifts and the last one sounds like a different company.
 
-This skill fixes both by doing the whole month in one sitting, with the audience and tone held
-constant across every piece, and by finishing each piece — copy, hashtags, call to action,
-visual brief — instead of leaving it as a prompt for later.
+This fixes both by doing the whole stretch in one sitting, with the audience and tone held
+constant, and by finishing each piece instead of leaving it as a prompt for later.
+
+Two weeks is the unit on purpose. Long enough that you have to think about mix and sequence,
+short enough that you will actually finish it.
 
 ---
 
@@ -65,11 +67,10 @@ visual brief — instead of leaving it as a prompt for later.
 
 | Input | Required | Where it comes from |
 |---|---|---|
-| Month and channels | Yes | You |
+| Start date and channel | Yes | You |
 | 5–10 topics, offers or key dates | Yes | You, or drawn from the pillars in Step 2 |
 | Audience, offer, tone | Yes | `product-marketing.md` if it exists, otherwise Step 1 asks |
 | Visual rules | No | `design.md` if it exists |
-| What performed before | Recommended | Your platform analytics — it calibrates hook style and format mix |
 
 ---
 
@@ -83,11 +84,11 @@ before you have answers:
 
 1. Who reads this, specifically? (Not "small businesses" — the person, and what they are worried about.)
 2. What do you sell them, and what does it cost?
-3. What should this month accomplish? (Awareness, leads, launch, retention — pick one.)
+3. What should these two weeks accomplish? Pick one: awareness, leads, or launch.
 4. What must never appear? (Topics, claims, competitors, anything legally restricted in your category.)
 
 Hold these constant for the entire batch. Re-establishing context per post is what makes a
-month of content sound like four different writers.
+batch of posts sound like four different writers.
 
 ### Step 2 — Set the pillars
 
@@ -101,30 +102,26 @@ without thinking. A default set that works for most businesses:
 | **Position** | What you believe that others in your category don't | 25% |
 | **Human** | The people, the workspace, the mistakes, the reasons | 15% |
 
-Adjust the mix to the month's goal — a launch month leans Prove and Position, a quiet month
-leans Teach. Write the mix down; it is what stops week four from being four sales posts.
+Adjust the mix to the goal: a launch leans Prove and Position, a quiet stretch leans Teach.
+Write the mix down. It is what stops week two from being five sales posts.
 
 ### Step 3 — Build the calendar
 
-Pick a cadence you can sustain for six months, not one. Three good pieces a week beats seven
-rushed ones, and the algorithm punishes the gap after you burn out far more than it rewards the
-sprint.
+Pick **one channel** and a cadence you could sustain for six months, not one. Three good pieces
+a week beats seven rushed ones.
 
-For each slot decide: **date · channel · pillar · format · topic · call to action.**
+For each slot decide: **date . pillar . format . topic . call to action.**
 
-Formats to rotate through so the feed does not flatten:
+Two formats, alternating:
 
 - **Feed post** — single image or text, one idea
-- **Carousel** — one idea per slide, 5–8 slides
-- **Short-form video** — 20–40 seconds, scripted
-- **Story / ephemeral** — low-effort, high-frequency, good for polls and questions
-- **Long-form text** — LinkedIn or a newsletter cross-post
+- **Carousel** — one idea per slide, 5 to 8 slides
 
 One call to action per piece. Two is not twice the conversion, it is half.
 
 ### Step 4 — Write every piece
 
-Draft the whole month before polishing any of it. Polish per piece and the voice drifts.
+Draft all of them before polishing any of them. Polish per piece and the voice drifts.
 
 **Feed post**
 
@@ -135,7 +132,7 @@ Close      — one call to action, phrased as a thing to do
 Hashtags   — 5–10 specific ones, no generic walls
 ```
 
-Hook formulas that hold up (rotate, don't repeat one twice in a month):
+Hook formulas that hold up. Rotate them; do not use one twice in two weeks:
 
 - **Curiosity** — "What nobody tells you about [thing]."
 - **Story** — "Last week a client asked us [question]." *(only if it happened)*
@@ -149,60 +146,20 @@ Hook formulas that hold up (rotate, don't repeat one twice in a month):
 - Slides 2–N: one idea each, 15 words maximum on the slide, the rest in the caption
 - Last slide: the call to action
 
-**Short-form video script**
+### Step 5 — Say what the image should be
 
-```
-0–3s    Hook — spoken line, on-screen text and the visual, all three at once
-3–10s   Sharpen the problem or the curiosity
-10–25s  The answer, concrete and fast
-25–30s  One call to action
-```
-
-Write the spoken line, the on-screen text and the shot direction as three separate columns. A
-script that only has the spoken part gets improvised on camera and loses the hook.
-
-**Story sequence**
-
-Three to five frames: hook, content, ask. Put an interaction sticker on at least one — a poll
-or a question box gives you next month's topics for free.
-
-**Long-form text**
-
-Open with the sharpest sentence you have, not with context. Break every two or three lines —
-walls of text lose the mobile reader. Close with a question you actually want answered.
-
-### Step 5 — Brief the visual
-
-Every piece needs art, including the text-only ones. A text post with a quote card outperforms
-a bare caption on nearly every platform, and it costs one extra step.
-
-Write the brief so someone else can build it without asking you anything:
-
-```
-Format:      1080×1350 (feed 4:5)
-Type:        quote card
-On-card text: "<the strongest line from the caption, max 20 words>"
-Imagery:     <photo direction, or "none — type only">
-Brand notes: <colors and type from design.md, if it exists>
-```
-
-If `design.md` exists, name the exact colors and typefaces from it. If it does not, say so
-plainly in the brief rather than inventing a palette.
+One or two sentences per piece, enough that someone else could make it without asking you: the
+format and size, what is on it, and whether it is a photo or type only. If `design.md` exists,
+name the exact colors and typefaces from it. If it does not, say so plainly rather than
+inventing a palette.
 
 ### Step 6 — Check before you ship
 
-Run every piece against this list. If `humanize-copy` is installed, run it here too and hold
-each caption to 42/60.
-
 - [ ] Every piece has one call to action, and it is a thing to do
 - [ ] No two pieces open with the same phrase or the same hook formula
-- [ ] Your brand name does not open every caption
 - [ ] The pillar mix matches what you set in Step 2
 - [ ] Every number, result or case is real — nothing invented to make a post land better
 - [ ] Nothing from the "must never appear" list in Step 1 got in
-- [ ] Hooks read well truncated: check where each platform actually cuts
-- [ ] Hashtags are specific to the topic, not a generic block copied across the month
-- [ ] Every piece has a visual brief, including the text-only ones
 - [ ] Read three captions aloud. If you stumble, rewrite that line
 
 ---
@@ -212,29 +169,26 @@ each caption to 42/60.
 One file: `content-calendar-YYYY-MM.md`.
 
 ```markdown
-# Content calendar — March 2026
+# Content calendar — March 3 to 16
 
-**Goal:** <the one thing this month is for>
+**Goal:** <the one thing these two weeks are for>
 **Pillars:** Teach 40% · Prove 20% · Position 25% · Human 15%
-**Cadence:** <channels and frequency>
+**Channel and cadence:** <channel, how many per week>
 
-| # | Date | Channel | Pillar | Format | Topic | CTA |
-|---|------|---------|--------|--------|-------|-----|
-| 01 | Mar 3 | Instagram | Teach | Carousel | ... | Save |
+| # | Date | Pillar | Format | Topic | CTA |
+|---|------|--------|--------|-------|-----|
+| 01 | Mar 3 | Teach | Carousel | ... | Save |
 
 ---
 
-## 01 · Mar 3 · Instagram · Teach · Carousel
+## 01 · Mar 3 · Teach · Carousel
 
 **Copy**
 <the finished caption, ready to paste>
 
 **Hashtags:** #... #...
 
-**Visual brief**
-Format: 1080×1350 · Type: carousel, 6 slides
-Slide 1: "<on-slide text>"
-...
+**Image:** <one or two sentences>
 
 **Notes:** <anything the scheduler needs to know>
 ```
@@ -243,17 +197,31 @@ Then repeat the block for every piece. One file, everything in it, nothing left 
 
 ---
 
-## Two things worth getting right
+## One rule that is not negotiable
 
 **Do not invent proof.** No fabricated numbers, results, testimonials or "a client told me"
 stories. If you want a piece to carry a result and you do not have one you can stand behind,
 write the mechanism instead — explain *how* the result happens. It reads as more credible than
-a statistic the reader cannot check, and it does not put you in the position of defending a
-number you made up.
+a statistic the reader cannot check, and it does not leave you defending a number you made up.
 
-**Repetition is invisible until it isn't.** Each caption can be fine on its own while the batch
-is unusable, because the same phrase opens six of them. Per-piece review will never catch that.
-The bundle checks in Step 6 exist specifically for it.
+---
+
+## What this skill does not do
+
+It plans **two weeks, one channel, two formats**. That is a starter plan, and it stops there on
+purpose:
+
+- No video: no short-form scripts, no shot lists, no hooks written for sound-on
+- No stories, no lives, no community management, no comment or DM handling
+- No image production — it describes the visual, it does not build it
+- No scheduling, no publishing, no platform integrations
+- No analytics: it does not read what performed, so it cannot tell you what to make next
+- No multi-channel sequencing, no repurposing one idea across platforms
+- No decision about which organic post deserves paid budget
+
+The hard part of content is not the first two weeks. It is month seven, when the obvious topics
+are gone and the only way to pick the next one is to read what the last thirty did. That loop is
+a different job than writing captions.
 
 ---
 

@@ -27,7 +27,7 @@ license: MIT
 
 **Dependencies: none.** This skill does not call other skills. Everything it needs is inline.
 It *pairs with* `humanize-copy` (this repo) as the copy gate — if you have it installed, run
-it; if not, the embedded checklist in Step 3 covers the essentials.
+it; if not, the embedded checklist in Step 2 covers the essentials.
 
 ---
 
@@ -40,7 +40,7 @@ Five skills. Two of them write a context file; the other three read it.
 | `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
 | `design-md` | `design.md` — how you look and how you sound | — |
 | `landing-md` | one self-contained `index.html` landing page | both files |
-| `social-calendar` | a month of finished social content | both files |
+| `social-calendar` | two weeks of finished social content | both files |
 | `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
 
 **Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
@@ -96,21 +96,7 @@ Three questions before writing anything:
 3. **What does the ad say?** Paste the actual headline/primary text. The page must repeat its
    promise — this is *message match*, and it is the single highest-leverage decision on the page.
 
-### Step 2 — Aesthetic direction
-
-`design.md` rules everything it specifies: exact hex values, fonts, logo usage, tone. Where it
-is silent, decide with this table and stay consistent:
-
-| Open question | Default | Because |
-|---|---|---|
-| Layout style | Clean, generous whitespace, one column on mobile | Dense layouts read as effort |
-| Accent usage | Brand anchor color on the CTA and section accents only | One color doing one job |
-| Type scale | 16px body minimum, H1 ≈ 2.25× body, `text-wrap: balance` on headings | Mobile readability |
-| Contrast | Text ≥4.5:1 against its background, always | Accessibility and legibility |
-| Icons | Inline SVG only, one stroke style — never emoji as icons | Emoji render differently everywhere |
-| Effects | None decorative: no gradient text, no glassmorphism, no `01/02/03` eyebrows | These read as AI-generated slop |
-
-### Step 3 — Write the copy (before any HTML)
+### Step 2 — Write the copy (before any HTML)
 
 **Above the fold:**
 - **H1** — max 12 words, mirrors the ad promise. Formulas: outcome-first
@@ -123,17 +109,11 @@ is silent, decide with this table and stay consistent:
 - **The form itself renders here**, in the hero, when traffic is paid and cold. 3 fields
   maximum for a top-of-funnel offer.
 
-**Section order (adjust to the offer, keep the logic):** proof strip → problem (in the
-customer's words from `product-marketing.md`) → solution as benefits with one concrete result
-each → how it works in 3 steps → testimonials with real names and numbers (only ones you can
-verify — never fabricate) → FAQ answering the top objections → final CTA with risk reversal.
+**Section order:** hero → problem in the customer's own words → solution as benefits →
+how it works → proof → FAQ → final CTA. Adjust to the offer, keep the logic.
 
-**Microcopy (the small text sells the click):**
-- Visible label on every field, never placeholder-only; helper text where a field could be
-  misread ("WhatsApp (10 dígitos)")
-- Errors state the cause and the fix, next to the field ("Ese correo no tiene @ — revísalo")
-- The thank-you message says what happens next and when ("Te escribimos hoy mismo")
-- One plain-language privacy line under the form
+**Microcopy:** visible label on every field, errors that say the cause and the fix, and a
+thank-you message that says what happens next and when.
 
 **Humanization gate.** If `humanize-copy` (this repo) is installed, run the full rubric
 (threshold 42/60).
@@ -146,7 +126,7 @@ rewrite it.
 `product-marketing.md` (for GrowthLab-method users in México that's Spanish, es-MX — no
 Spain-isms, no unadapted anglicisms).
 
-### Step 4 — Hero image
+### Step 3 — Hero image
 
 - **Default: a free stock library** that permits commercial use without attribution. Search in
   English; pick an image that matches the ad creative so the visual promise carries through.
@@ -157,7 +137,7 @@ Spain-isms, no unadapted anglicisms).
 - If you hold a paid stock subscription, its assets are licensed to YOUR account — fine on your
   own pages, never redistributed as raw files or handed to a third party.
 
-### Step 5 — Build one `index.html`
+### Step 4 — Build one `index.html`
 
 Build rules, in order of importance:
 
@@ -175,22 +155,16 @@ Build rules, in order of importance:
 6. **A thank-you state** — either a `gracias.html` or an inline confirmation block, saying
    what happens next. The conversion event fires here.
 
-### Step 6 — QA gate (do not send traffic without it)
+### Step 5 — QA gate (do not send traffic without it)
 
-- [ ] H1 repeats the ad's promise (read them side by side)
-- [ ] Offer visible without scrolling, on a 375px screen
+- [ ] H1 repeats the ad's promise — read them side by side
+- [ ] Offer and form visible without scrolling on a 375px screen
 - [ ] ONE call to action (repeated is fine; competing is not)
-- [ ] Form ≤3 fields, visible labels, keyboard types match inputs (email/tel)
-- [ ] Nothing in the copy disqualifies the exact ICP the campaign targets (minimums,
-      prerequisites, "solo para X") — check against `product-marketing.md`
-- [ ] Text contrast ≥4.5:1; tap targets ≥48px; no horizontal scroll
-- [ ] Hero image ≤200KB; page total under 2MB
-- [ ] UTM fields present and populated (test with `?utm_source=test` in the URL)
-- [ ] Thank-you state exists and the conversion tag fires on it (GTM/pixel — verify with a
-      test submission BEFORE spending a peso)
+- [ ] Form ≤3 fields, visible labels, keyboard types match inputs
+- [ ] Text contrast ≥4.5:1, tap targets ≥48px, no horizontal scroll
 - [ ] Every number on the page is one you can defend. No invented stats, ever.
 
-### Step 7 — Publish and wire
+### Step 6 — Publish and wire
 
 Host the file anywhere that serves static HTML. Then wire the
 conversion: one well-built form-submit trigger in Google Tag Manager can feed Meta and Google
@@ -202,7 +176,26 @@ at the same time — set it up once, verify it in both platforms, and only then 
 
 - `index.html` — the complete landing page, self-contained
 - `gracias.html` (or inline thank-you state) — with the conversion event
-- A filled QA gate (Step 6) — the page ships only when every box is checked
+- A filled QA gate (Step 5) — the page ships only when every box is checked
+
+---
+
+## What this skill does not do
+
+It builds **one page for one offer**. Deliberately, it stops there:
+
+- No aesthetic direction system — it follows `design.md` and applies sane defaults where that
+  file is silent. Art direction is a judgment call, not a table.
+- No A/B testing, no variant generation, no experiment design
+- No analytics wiring beyond "put a form-submit trigger in your tag manager and verify it fires"
+- No multi-step forms, no quizzes, no calculators, no dynamic personalization
+- No page speed budget beyond keeping the hero image small
+- No iteration loop: it does not read session recordings, heatmaps or form-abandonment data and
+  tell you what to change next
+
+A page that converts is the start of the work, not the end of it. If the page is live and the
+numbers are not moving, the answer is in the data, and reading that data is a different job
+than writing HTML.
 
 ---
 
