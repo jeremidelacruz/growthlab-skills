@@ -10,7 +10,7 @@ description: >
   sources a hero image, renders a single mobile-first HTML file, and gates everything
   through a pre-launch QA checklist. Self-contained: no other skills required.
   Completes the trilogy: product-marketing-md → design-md → landing-md.
-version: 0.1.0
+version: 0.2.0
 author: GrowthLab (growthlab.mx)
 license: MIT
 ---
@@ -25,8 +25,8 @@ license: MIT
 > lead form where it converts and a QA gate before any paid traffic touches it.
 
 **Dependencies: none.** This skill does not call other skills. Everything it needs is inline.
-It *pairs with* `humanizalo` (github.com/jeremidelacruz/humanizalo) as the copy gate — if you
-have it installed, run it; if not, the embedded checklist in Step 3 covers the essentials.
+It *pairs with* `humanize-copy` (this repo) as the copy gate — if you have it installed, run
+it; if not, the embedded checklist in Step 3 covers the essentials.
 
 ---
 
@@ -111,7 +111,8 @@ verify — never fabricate) → FAQ answering the top objections → final CTA w
 - The thank-you message says what happens next and when ("Te escribimos hoy mismo")
 - One plain-language privacy line under the form
 
-**Humanization gate.** If `humanizalo` is installed, run the full rubric (threshold 42/60).
+**Humanization gate.** If `humanize-copy` (this repo) is installed, run the full rubric
+(threshold 42/60).
 If not, the minimum embedded pass: no em dashes in the copy, no "no es X, es Y" constructions,
 no sentence openers like "En un mundo donde", vary sentence length, cut every adverb that
 survives a second read, and read the hero out loud — if it sounds like a press release,
@@ -187,4 +188,5 @@ GrowthLab-original text. While writing our internal landing tooling we studied a
 (without re-hosting): **UI/UX Pro Max** by Next Level Builder (MIT) for its style/palette/
 typography decision databases, **impeccable** (Apache 2.0) for its anti-slop HTML production
 standards, and **huashu-design** by alchaincyf (MIT) for its self-contained HTML craft.
-The copy gate pairs with **humanizalo** (github.com/jeremidelacruz/humanizalo).
+The copy gate pairs with **`humanize-copy`** (this repo), whose scored audit loop is itself
+adapted from **humanizalo** (github.com/jeremidelacruz/humanizalo, MIT).
