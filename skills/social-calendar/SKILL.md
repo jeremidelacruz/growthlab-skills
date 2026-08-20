@@ -22,10 +22,30 @@ license: MIT
 > whoever schedules it. Not ideas — finished copy, with the visual each piece needs described
 > well enough that a designer can build it without asking you anything.
 
-**Dependencies: none.** Everything is inline. It reads two optional context files if they
-exist in the project: `product-marketing.md` (audience, offer, customer language) and
-`design.md` (visual rules) — see the `product-marketing-md` and `design-md` skills. It also
-pairs with `humanize-copy` as a final gate; if that skill is installed, run it at Step 6.
+**Dependencies: none.** Everything is inline. It reads `product-marketing.md` (audience, offer,
+customer language) and `design.md` (visual rules) when they exist, and asks instead when they
+do not. It also pairs with `humanize-copy` as a final gate; if that skill is installed, run it
+at Step 6.
+
+---
+
+## The set
+
+Five skills. Two of them write a context file; the other three read it.
+
+| Skill | What it produces | Reads |
+|---|---|---|
+| `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
+| `design-md` | `design.md` — how you look and how you sound | — |
+| `landing-md` | one self-contained `index.html` landing page | both files |
+| `social-calendar` | a month of finished social content | both files |
+| `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
+
+**Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
+asks you instead, and says what it had to assume. The files are what make the answers specific
+rather than generic — write them once and every other skill in the set gets sharper.
+
+**You are here: `social-calendar`** — it reads both files. `product-marketing.md` decides the copy, `design.md` decides the visual briefs.
 
 ---
 

@@ -9,7 +9,7 @@ description: >
   Writes conversion copy with message match against your ad, applies your brand rules,
   sources a hero image, renders a single mobile-first HTML file, and gates everything
   through a pre-launch QA checklist. Self-contained: no other skills required.
-  Completes the trilogy: product-marketing-md → design-md → landing-md.
+  Reads the two context files the set is built on: `product-marketing.md` and `design.md`.
 version: 0.2.0
 author: GrowthLab (growthlab.mx)
 license: MIT
@@ -31,6 +31,26 @@ it; if not, the embedded checklist in Step 3 covers the essentials.
 
 ---
 
+## The set
+
+Five skills. Two of them write a context file; the other three read it.
+
+| Skill | What it produces | Reads |
+|---|---|---|
+| `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
+| `design-md` | `design.md` — how you look and how you sound | — |
+| `landing-md` | one self-contained `index.html` landing page | both files |
+| `social-calendar` | a month of finished social content | both files |
+| `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
+
+**Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
+asks you instead, and says what it had to assume. The files are what make the answers specific
+rather than generic — write them once and every other skill in the set gets sharper.
+
+**You are here: `landing-md`** — it consumes both files. Without them it can still build a page, but you will answer a lot of questions first.
+
+---
+
 ## Why this works
 
 Most landing pages fail before the visitor reads a word, for one of two reasons:
@@ -43,13 +63,16 @@ Most landing pages fail before the visitor reads a word, for one of two reasons:
 This skill builds against both failures by default: the H1 mirrors the ad, and the form lives
 in the first viewport. Not as an A/B test idea — as the starting point.
 
-### The trilogy
+### The two files this page is built from
 
-| File | Answers | Skill |
+| File | Answers | Written by |
 |---|---|---|
-| `product-marketing.md` | What you sell, to whom, why they buy | `product-marketing-md` |
-| `design.md` | How you look and sound | `design-md` |
-| `index.html` (this skill's output) | Where the click lands | `landing-md` |
+| `product-marketing.md` | What you sell, to whom, why they buy, how they talk | `product-marketing-md` |
+| `design.md` | How you look and how you sound | `design-md` |
+
+Without them this skill still builds a page — it just has to interview you first, and the page
+is only as good as the answers you improvise. With them, Step 0 is a file read and every later
+step inherits decisions you already made once.
 
 ---
 

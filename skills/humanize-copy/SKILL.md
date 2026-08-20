@@ -24,8 +24,28 @@ license: MIT
 > the first and you get clean, dead prose, which is still obviously generated.
 
 **Dependencies: none.** Everything this skill needs is inline. If a `product-marketing.md`
-exists in the project (see the `product-marketing-md` skill), read it first: the voice should
-come from your actual brand and audience, not from the model's idea of what sounds lively.
+exists in the project, read it first: the voice should come from your actual brand and
+audience, not from the model's idea of what sounds lively.
+
+---
+
+## The set
+
+Five skills. Two of them write a context file; the other three read it.
+
+| Skill | What it produces | Reads |
+|---|---|---|
+| `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
+| `design-md` | `design.md` — how you look and how you sound | — |
+| `landing-md` | one self-contained `index.html` landing page | both files |
+| `social-calendar` | a month of finished social content | both files |
+| `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
+
+**Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
+asks you instead, and says what it had to assume. The files are what make the answers specific
+rather than generic — write them once and every other skill in the set gets sharper.
+
+**You are here: `humanize-copy`** — it reads `product-marketing.md` for voice. Without it, Step 1 asks three questions instead.
 
 ---
 

@@ -25,9 +25,25 @@ We studied the ecosystem — hundreds of community skills and agents — and kep
 | [`humanize-copy`](skills/humanize-copy/SKILL.md) | Rewrites AI-drafted text so it reads like a person wrote it. 28 machine-writing tells across five categories, a rewrite pass, a voice pass, then a six-dimension score with a loop until it passes. English-first with a Spanish section, because the tells are language-specific and translating the list does not catch them. Self-contained, no dependencies. |
 | [`social-calendar`](skills/social-calendar/SKILL.md) | Turns a month, your channels and a few topics into a finished content package: four pillars, a dated calendar, ready-to-publish copy for every format, a visual brief per piece, and a QA pass. One markdown file, nothing left as a prompt for later. Self-contained, no dependencies. |
 
-The three form a trilogy: `product-marketing.md` is the **business** half of your AI context (what you sell, to whom, why they buy); `design.md` is the **visual** half (how you look and sound); `landing-md` turns both into **the page your ad clicks land on**. Give your agent the first two, and the third builds with them.
+### How they fit together
 
-`humanize-copy` and `social-calendar` are the **writing** half. The first is a gate you run on anything a model drafted before a human reads it. The second plans and writes a month of social content in one pass. Both read the two context files when they exist, and both work fine without them.
+Two of the five write a context file. The other three read it.
+
+```
+product-marketing-md ──> product-marketing.md ─┐
+                                               ├──> landing-md      (the page)
+design-md ─────────────> design.md ────────────┤──> social-calendar (the month)
+                                               └──> humanize-copy   (any draft)
+```
+
+`product-marketing.md` is the **business** half of your AI context: what you sell, to whom, why
+they buy, and the words they use. `design.md` is the **visual** half: colors, type, logo rules,
+tone. Between them they answer the questions a model would otherwise guess at.
+
+**Nothing here calls anything else.** Each skill runs alone — when a context file is missing it
+interviews you and tells you what it assumed. But write the two files once and every other skill
+in the set stops asking and starts knowing. That is the whole method: context first, then the
+work.
 
 More skills coming — this repo grows as we clean up and release more of our internal toolkit.
 

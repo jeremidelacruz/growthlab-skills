@@ -16,6 +16,23 @@ GrowthLab-original skills — each one self-contained, MIT-licensed, and safe to
 
 ---
 
+## How they fit together
+
+Two skills write a context file. Three read it.
+
+```
+product-marketing-md ──> product-marketing.md ─┐
+                                               ├──> landing-md      (the page)
+design-md ─────────────> design.md ────────────┤──> social-calendar (the month)
+                                               └──> humanize-copy   (any draft)
+```
+
+**No skill calls another skill.** Each one runs alone: when a context file is missing it asks
+you and states what it assumed. Writing the two files once is what makes the other three stop
+guessing — that is the point of the set, not a dependency between them.
+
+---
+
 ## Install
 
 Copy a skill's folder into your project's `.claude/skills/<skill-name>/`, restart Claude Code, and invoke it with `/<skill-name>` or by describing the task.

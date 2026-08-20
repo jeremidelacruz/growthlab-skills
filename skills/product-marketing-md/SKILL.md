@@ -29,6 +29,26 @@ license: MIT
 
 ---
 
+## The set
+
+Five skills. Two of them write a context file; the other three read it.
+
+| Skill | What it produces | Reads |
+|---|---|---|
+| `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
+| `design-md` | `design.md` — how you look and how you sound | — |
+| `landing-md` | one self-contained `index.html` landing page | both files |
+| `social-calendar` | a month of finished social content | both files |
+| `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
+
+**Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
+asks you instead, and says what it had to assume. The files are what make the answers specific
+rather than generic — write them once and every other skill in the set gets sharper.
+
+**You are here: `product-marketing-md`** — it writes the file the other skills read. Start here.
+
+---
+
 ## Why this works
 
 Ask an LLM for "a landing page for my product" and it will give you something that looks
@@ -59,8 +79,11 @@ They are two halves of one context, and they answer different questions:
 
 `design.md` alone makes on-brand work that says nothing. `product-marketing.md` alone makes
 sharp arguments that look generic. Together they make work that is *both* on-brand and on-message
-— which is the only kind that sells. Give your agent both, and make reading them step 1 of every
-task.
+— which is the only kind that sells.
+
+Three skills in this repo read them: `landing-md` builds the page, `social-calendar` plans and
+writes the month, `humanize-copy` uses the voice to rewrite anything a model drafted. Write the
+two files once and all three get sharper. Make reading them step 1 of every task.
 
 ---
 

@@ -25,6 +25,26 @@ license: MIT
 
 ---
 
+## The set
+
+Five skills. Two of them write a context file; the other three read it.
+
+| Skill | What it produces | Reads |
+|---|---|---|
+| `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
+| `design-md` | `design.md` — how you look and how you sound | — |
+| `landing-md` | one self-contained `index.html` landing page | both files |
+| `social-calendar` | a month of finished social content | both files |
+| `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
+
+**Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
+asks you instead, and says what it had to assume. The files are what make the answers specific
+rather than generic — write them once and every other skill in the set gets sharper.
+
+**You are here: `design-md`** — it writes the visual half of the context. Pairs with `product-marketing-md`.
+
+---
+
 ## Why this works
 
 LLMs improvise when context is missing. "Make it on-brand" is unfalsifiable — the model cannot check its own output against it, so it guesses, and the guess is usually a plausible-looking near-miss: navy instead of the actual blue, Montserrat instead of the actual typeface, a logo redrawn from memory.
