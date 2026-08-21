@@ -34,7 +34,7 @@ More skills coming — this repo grows as we clean up and release more of our in
 2. Restart Claude Code (or reload skills) so it picks up the new skill.
 3. Invoke it by typing `/<skill-name>` in chat, or just describe the task — the skill's trigger phrases will match.
 
-> **Tip:** `design-md` pairs well with a `CLAUDE.md` that tells your agent *"Before any creative task, read `design.md` and follow it exactly."* That one line is what turns "make it on-brand" into a rule the model can actually check itself against.
+> **Tip:** `product-marketing-md` and `design-md` pair well with a `CLAUDE.md` that tells your agent *"Before any creative task, read `product-marketing.md` and `design.md` and follow them exactly."* That one line is what turns "make it on-brand" into a rule the model can actually check itself against — and "write something for my product" into copy aimed at your real customer.
 
 ---
 
@@ -43,6 +43,18 @@ More skills coming — this repo grows as we clean up and release more of our in
 Most teams use AI for marketing by pasting a prompt into a chatbot and hoping. We don't. The difference is **context**: our agents read a `design.md` (visual identity) and a product-marketing context file *before* they make anything. These skills are the tools that produce and enforce that context.
 
 We're an AI-forward agency — Claude Code is part of our real delivery workflow, not a demo.
+
+---
+
+## 🎓 Aprende el método completo — taller presencial
+
+Estas skills son piezas del sistema con el que operamos la agencia. El método completo lo
+enseñamos en vivo en **«Haz marketing real con Claude Code»**: taller presencial en Monterrey,
+laptop en mano, construyendo sobre TU negocio — tus dos archivos de contexto
+(`product-marketing.md` + `design.md`), tu contenido, tus anuncios, tu landing y tu medición.
+No es un curso de prompts: sales con cosas terminadas. No necesitas saber programar.
+
+👉 **[Inscríbete aquí](https://academy.growthlab.mx/inscribirse/taller-haz-marketing-real-con-claude-code/?utm_source=github&utm_medium=readme&utm_campaign=taller-sep)**
 
 ---
 
