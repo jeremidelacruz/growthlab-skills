@@ -203,6 +203,11 @@ Build rules, in order of importance:
    - an embed/script the platform provides, or
    - `mailto:` as an explicit stopgap, labelled as one.
 
+   **Never invent a plausible endpoint.** A made-up URL on a domain you did not verify is worse
+   than an obvious stopgap: it looks wired, so nobody checks it, and the page captures zero while
+   appearing to work. If you were not given a destination, use `mailto:` — it is unmistakably
+   provisional, and it still delivers the lead.
+
    Whichever it is, say it out loud in your handoff. A `TODO` buried in the HTML is not a handoff.
 6. **Name the conversion event.** Declare it once and use it in both the page and the handoff —
    default `dataLayer.push({event: 'lead_submit'})`. If you invent a different name and never say
@@ -242,6 +247,17 @@ Build rules, in order of importance:
 **Write the filled gate into the output folder** as `qa-gate.md`, with the date and who ran it.
 A checklist that lives only in a chat reply is not evidence — the next person to open the folder
 has no way to know it was ever run.
+
+**Assumptions have to be visible in the page, not only in a sidecar file.** An HTML comment is
+invisible to whoever opens the page, and a separate `assumptions.md` is invisible to whoever does
+not. While any assumption is unresolved, render a plain banner at the top of `index.html` saying
+what is unconfirmed and that the page is not ready for paid traffic. Deleting that banner is the
+last step before launch, and someone does it on purpose.
+
+**An unrun check is a failure, not a warning.** If you could not measure contrast, or could not
+open the page at 375px, the box does not get a partial mark — it gets a fail with the reason.
+"Verified by construction" is a calculation, and this gate exists because calculations about
+rendered pages are wrong often enough to matter.
 
 ### Step 6 — Publish and wire
 
