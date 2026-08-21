@@ -25,27 +25,21 @@ license: MIT
 > the business half of your AI context. The visual half is `design.md` (see the `design-md`
 > skill). Neither works alone.
 
-**Dependencies: none.** This skill does not call other skills. Everything it needs is inline.
+**No skill dependencies.** This skill never calls another skill; everything it needs is inline.
 
 ---
 
 ## The set
 
-Five skills. Two of them write a context file; the other three read it.
+This skill is one of five in the same repo. Two of them write a context file; three read it.
 
-| Skill | What it produces | Reads |
-|---|---|---|
-| `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
-| `design-md` | `design.md` — how you look and how you sound | — |
-| `landing-md` | one self-contained `index.html` landing page | both files |
-| `social-calendar` | two weeks of finished social content | both files |
-| `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
+`product-marketing-md` writes `product-marketing.md` (what you sell, to whom, why they buy).
+`design-md` writes `design.md` (how you look and how you sound). Those two files are read by
+`landing-md`, `social-calendar` and `humanize-copy`.
 
-**Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
-asks you instead, and says what it had to assume. The files are what make the answers specific
-rather than generic — write them once and every other skill in the set gets sharper.
-
-**You are here: `product-marketing-md`** — it writes the file the other skills read. Start here.
+**You need none of them to run this one.** They are separate downloads from
+[github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills),
+and if this file is all you have, everything below still works.
 
 ---
 
@@ -105,22 +99,40 @@ them — a blurred ICP produces blurred copy.
 
 ---
 
-## The one hard rule: never invent a number
+## The source rule
 
-This is the rule that makes the file trustworthy, so it comes first.
+Everything you write about the business, its customers or its competitors has to trace back to
+something you were given. **Not just numbers. Claims too.**
 
-**If a figure has no source, it does not go in the file.** No "~40% faster," no "trusted by
-thousands," no "2x ROI" unless the user can point to where that number comes from. A made-up
-proof point is worse than no proof point: it feels concrete, survives every review, and then
-gets repeated in a hundred pieces of copy until someone asks for the source and there isn't one.
+A claim is anything a reader could check and find false:
 
-When the user offers a number, ask one question: *"Where does that come from — can we cite it?"*
+- how the service works, or what is included in it
+- a security, safety or privacy property ("the connection is read-only")
+- a turnaround time, a guarantee, a policy
+- what a competitor believes, charges or is bad at
+- what the customer feels, fears or wants
 
-- Has a source → record it **with** the source next to it.
-- No source → write `[SIN FUENTE — no publicar]` in its place and move on.
+Three moves, in this order:
 
-Everything downstream inherits this. Copy, ads, and reports built on this file cannot cite a
-number the file doesn't vouch for. That is the point.
+1. **Cite it.** It came from a context file or the person told you. Use it.
+2. **Cut it.** No source? Delete the sentence. Replacing it with a vaguer sentence is not a fix.
+3. **Mark it.** If the piece structurally needs something you were not given, write it and mark
+   that line `[ASSUMED — confirm before publishing]`.
+
+**Nothing unsourced and unmarked ships.** A marked guess is a question for the owner. An unmarked
+guess is a promise they get held to.
+
+> This rule is wider than it used to be for a reason. In testing, a run of this skill published
+> "the connection is read-only" about a fintech product, and another asserted that a mechanic
+> keeps every removed part on a labeled tray. Neither is a number, so a numbers-only rule waved
+> both through. Both are promises somebody would have been held to.
+
+### When you cannot ask
+
+If you are running unattended, or inside someone else's workflow, and the questions below cannot
+be answered: **do not stop, and do not assume silently.** State the questions, answer each with
+the most defensible assumption you can support, mark them, and put them in an `## Assumptions`
+block at the top of what you deliver. The reader needs to see the guesses before they see the work.
 
 ---
 
@@ -128,8 +140,17 @@ number the file doesn't vouch for. That is the point.
 
 ### Step 1 — Check for an existing file
 
-Look for `product-marketing.md` in the project root and in `.agents/`. If it exists, read it,
-summarize what's captured, and ask which sections to update — don't re-interview from zero.
+Look for `product-marketing.md` in the project root and in `.agents/`.
+
+**If you find one, check whose it is before you touch it.** Read only its first section and
+compare the product and company named there against the business you were asked about. If they
+do not match, that file belongs to someone else: **do not read on, do not merge, do not
+overwrite.** Write a new file under a distinct name (`product-marketing-<business>.md`) and tell
+the person both files now exist so they can decide what to do. A repo with several clients in it
+is normal; silently merging two of them is not recoverable.
+
+If it is the same business: read it, summarize what's captured, and ask which sections to
+update — don't re-interview from zero.
 
 If it doesn't exist, offer two paths and let the user pick:
 
@@ -240,9 +261,21 @@ State the result of each check; don't just assert "done."
 | **ICP is specific** | "Small businesses" / "everyone" — not a person you could picture |
 | **Verbatim language is present** | Section 6 has zero real quotes, only paraphrases |
 | **Differentiator is honest** | Section 5 lists something a competitor could equally claim |
-| **Anti-persona exists** | Section 2 can't name anyone the product is *not* for |
-| **Unknowns are labelled** | A guessed value is left unmarked instead of `[TBD]` |
+| **Anti-persona is sourced** | Section 2 names an anti-persona nobody stated, unmarked. An empty `[TBD]` here passes; an invented one does not |
+| **Competitor claims are sourced** | Section 4 asserts what a competitor believes, charges or is bad at, without a source and unmarked |
+| **Customer psychology is sourced** | Section 3 asserts what the customer feels or fears, with no quote and no mark |
+| **Unknowns are labelled** | A guessed value is left unmarked instead of `[TBD]` or `[ASSUMED]` |
 | **Provenance is recorded** | The reader can't tell where the file's claims came from |
+
+**What a failure means.** A failed check is not a note, it is a stop. Fix it, or mark the value
+and say so when you hand the file over: *"this file has N unresolved checks; do not generate paid
+copy from it until they close."* Never resolve a check by deleting the check, and never hand over
+a file that fails one without saying which.
+
+**Never invent to pass a check.** If a check asks for something nobody gave you — an
+anti-persona, a competitor weakness — the passing answer is `[TBD — no preguntado]`, not a
+plausible guess. A check that pressures you into fabricating has failed at its job, and so have
+you.
 
 If a check fails, fix it or flag the value. Never resolve a failed check by deleting the check.
 

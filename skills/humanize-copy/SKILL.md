@@ -23,29 +23,22 @@ license: MIT
 > That is two jobs, not one — strip the machine patterns, then put a voice back in. Do only
 > the first and you get clean, dead prose, which is still obviously generated.
 
-**Dependencies: none.** Everything this skill needs is inline. If a `product-marketing.md`
-exists in the project, read it first: the voice should come from your actual brand and
-audience, not from the model's idea of what sounds lively.
+**No skill dependencies.** This skill never calls another skill. It *reads* one optional context
+file, `product-marketing.md`, for voice, and works without it — see Step 1.
 
 ---
 
 ## The set
 
-Five skills. Two of them write a context file; the other three read it.
+This skill is one of five in the same repo. Two of them write a context file; three read it.
 
-| Skill | What it produces | Reads |
-|---|---|---|
-| `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
-| `design-md` | `design.md` — how you look and how you sound | — |
-| `landing-md` | one self-contained `index.html` landing page | both files |
-| `social-calendar` | two weeks of finished social content | both files |
-| `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
+`product-marketing-md` writes `product-marketing.md` (what you sell, to whom, why they buy).
+`design-md` writes `design.md` (how you look and how you sound). Those two files are read by
+`landing-md`, `social-calendar` and `humanize-copy`.
 
-**Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
-asks you instead, and says what it had to assume. The files are what make the answers specific
-rather than generic — write them once and every other skill in the set gets sharper.
-
-**You are here: `humanize-copy`** — it reads `product-marketing.md` for voice. Without it, Step 1 asks three questions instead.
+**You need none of them to run this one.** They are separate downloads from
+[github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills),
+and if this file is all you have, everything below still works.
 
 ---
 
@@ -62,6 +55,43 @@ removed and no point of view is still flat, and flatness is the loudest tell the
 
 So this skill does a pass for each: **subtract** the patterns, **add** a voice, then **score**
 the result so you know whether it actually landed.
+
+---
+
+## The source rule
+
+Everything you write about the business, its customers or its competitors has to trace back to
+something you were given. **Not just numbers. Claims too.**
+
+A claim is anything a reader could check and find false:
+
+- how the service works, or what is included in it
+- a security, safety or privacy property ("the connection is read-only")
+- a turnaround time, a guarantee, a policy
+- what a competitor believes, charges or is bad at
+- what the customer feels, fears or wants
+
+Three moves, in this order:
+
+1. **Cite it.** It came from a context file or the person told you. Use it.
+2. **Cut it.** No source? Delete the sentence. Replacing it with a vaguer sentence is not a fix.
+3. **Mark it.** If the piece structurally needs something you were not given, write it and mark
+   that line `[ASSUMED — confirm before publishing]`.
+
+**Nothing unsourced and unmarked ships.** A marked guess is a question for the owner. An unmarked
+guess is a promise they get held to.
+
+> This rule is wider than it used to be for a reason. In testing, a run of this skill published
+> "the connection is read-only" about a fintech product, and another asserted that a mechanic
+> keeps every removed part on a labeled tray. Neither is a number, so a numbers-only rule waved
+> both through. Both are promises somebody would have been held to.
+
+### When you cannot ask
+
+If you are running unattended, or inside someone else's workflow, and the questions below cannot
+be answered: **do not stop, and do not assume silently.** State the questions, answer each with
+the most defensible assumption you can support, mark them, and put them in an `## Assumptions`
+block at the top of what you deliver. The reader needs to see the guesses before they see the work.
 
 ---
 
@@ -100,10 +130,6 @@ The ones that show up most. They are not the whole list — see "What this skill
 
 **Fix:** replace with a specific fact, a named source, or a mechanism you can explain. If you
 cannot be specific, cut the sentence — a vaguer sentence in its place is not a fix.
-
-> **The one hard rule:** never invent a number, a case study or a quote to make copy land
-> better. If you do not have the figure, explain *how* the result happens instead. A reader who
-> understands the mechanism trusts you more than one shown a statistic they cannot check.
 
 ### B. Vocabulary — the accent
 

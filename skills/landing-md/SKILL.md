@@ -25,29 +25,24 @@ license: MIT
 > server — with the
 > lead form where it converts and a QA gate before any paid traffic touches it.
 
-**Dependencies: none.** This skill does not call other skills. Everything it needs is inline.
-It *pairs with* `humanize-copy` (this repo) as the copy gate — if you have it installed, run
-it; if not, the embedded checklist in Step 2 covers the essentials.
+**No skill dependencies.** This skill never calls another skill. It *reads* two optional context
+files, `product-marketing.md` and `design.md`, and works without them — see Step 0. It pairs with
+`humanize-copy` as the copy gate; if you do not have it, the embedded checklist in Step 2 covers
+the essentials.
 
 ---
 
 ## The set
 
-Five skills. Two of them write a context file; the other three read it.
+This skill is one of five in the same repo. Two of them write a context file; three read it.
 
-| Skill | What it produces | Reads |
-|---|---|---|
-| `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
-| `design-md` | `design.md` — how you look and how you sound | — |
-| `landing-md` | one self-contained `index.html` landing page | both files |
-| `social-calendar` | two weeks of finished social content | both files |
-| `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
+`product-marketing-md` writes `product-marketing.md` (what you sell, to whom, why they buy).
+`design-md` writes `design.md` (how you look and how you sound). Those two files are read by
+`landing-md`, `social-calendar` and `humanize-copy`.
 
-**Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
-asks you instead, and says what it had to assume. The files are what make the answers specific
-rather than generic — write them once and every other skill in the set gets sharper.
-
-**You are here: `landing-md`** — it consumes both files. Without them it can still build a page, but you will answer a lot of questions first.
+**You need none of them to run this one.** They are separate downloads from
+[github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills),
+and if this file is all you have, everything below still works.
 
 ---
 
@@ -73,6 +68,43 @@ in the first viewport. Not as an A/B test idea — as the starting point.
 Without them this skill still builds a page — it just has to interview you first, and the page
 is only as good as the answers you improvise. With them, Step 0 is a file read and every later
 step inherits decisions you already made once.
+
+---
+
+## The source rule
+
+Everything you write about the business, its customers or its competitors has to trace back to
+something you were given. **Not just numbers. Claims too.**
+
+A claim is anything a reader could check and find false:
+
+- how the service works, or what is included in it
+- a security, safety or privacy property ("the connection is read-only")
+- a turnaround time, a guarantee, a policy
+- what a competitor believes, charges or is bad at
+- what the customer feels, fears or wants
+
+Three moves, in this order:
+
+1. **Cite it.** It came from a context file or the person told you. Use it.
+2. **Cut it.** No source? Delete the sentence. Replacing it with a vaguer sentence is not a fix.
+3. **Mark it.** If the piece structurally needs something you were not given, write it and mark
+   that line `[ASSUMED — confirm before publishing]`.
+
+**Nothing unsourced and unmarked ships.** A marked guess is a question for the owner. An unmarked
+guess is a promise they get held to.
+
+> This rule is wider than it used to be for a reason. In testing, a run of this skill published
+> "the connection is read-only" about a fintech product, and another asserted that a mechanic
+> keeps every removed part on a labeled tray. Neither is a number, so a numbers-only rule waved
+> both through. Both are promises somebody would have been held to.
+
+### When you cannot ask
+
+If you are running unattended, or inside someone else's workflow, and the questions below cannot
+be answered: **do not stop, and do not assume silently.** State the questions, answer each with
+the most defensible assumption you can support, mark them, and put them in an `## Assumptions`
+block at the top of what you deliver. The reader needs to see the guesses before they see the work.
 
 ---
 

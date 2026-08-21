@@ -22,30 +22,23 @@ license: MIT
 > a list of topics someone still has to write, but captions you can paste. One channel, two
 > formats, done in one sitting.
 
-**Dependencies: none.** Everything is inline. It reads `product-marketing.md` (audience, offer,
-customer language) and `design.md` (visual rules) when they exist, and asks instead when they
-do not. It also pairs with `humanize-copy` as a final gate; if that skill is installed, run it
-at Step 6.
+**No skill dependencies.** This skill never calls another skill. It *reads* two optional context
+files, `product-marketing.md` and `design.md`, and works without them — see Step 1. It pairs with
+`humanize-copy` as a final gate at Step 6 if you have it.
 
 ---
 
 ## The set
 
-Five skills. Two of them write a context file; the other three read it.
+This skill is one of five in the same repo. Two of them write a context file; three read it.
 
-| Skill | What it produces | Reads |
-|---|---|---|
-| `product-marketing-md` | `product-marketing.md` — what you sell, to whom, why they buy | — |
-| `design-md` | `design.md` — how you look and how you sound | — |
-| `landing-md` | one self-contained `index.html` landing page | both files |
-| `social-calendar` | two weeks of finished social content | both files |
-| `humanize-copy` | any draft, rewritten so it reads like a person wrote it | `product-marketing.md` |
+`product-marketing-md` writes `product-marketing.md` (what you sell, to whom, why they buy).
+`design-md` writes `design.md` (how you look and how you sound). Those two files are read by
+`landing-md`, `social-calendar` and `humanize-copy`.
 
-**Nothing here calls anything else.** Every skill runs alone: when a context file is missing it
-asks you instead, and says what it had to assume. The files are what make the answers specific
-rather than generic — write them once and every other skill in the set gets sharper.
-
-**You are here: `social-calendar`** — it reads both files. `product-marketing.md` decides the copy, `design.md` decides how the images should look.
+**You need none of them to run this one.** They are separate downloads from
+[github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills),
+and if this file is all you have, everything below still works.
 
 ---
 
@@ -71,6 +64,43 @@ short enough that you will actually finish it.
 | 5–10 topics, offers or key dates | Yes | You, or drawn from the pillars in Step 2 |
 | Audience, offer, tone | Yes | `product-marketing.md` if it exists, otherwise Step 1 asks |
 | Visual rules | No | `design.md` if it exists |
+
+---
+
+## The source rule
+
+Everything you write about the business, its customers or its competitors has to trace back to
+something you were given. **Not just numbers. Claims too.**
+
+A claim is anything a reader could check and find false:
+
+- how the service works, or what is included in it
+- a security, safety or privacy property ("the connection is read-only")
+- a turnaround time, a guarantee, a policy
+- what a competitor believes, charges or is bad at
+- what the customer feels, fears or wants
+
+Three moves, in this order:
+
+1. **Cite it.** It came from a context file or the person told you. Use it.
+2. **Cut it.** No source? Delete the sentence. Replacing it with a vaguer sentence is not a fix.
+3. **Mark it.** If the piece structurally needs something you were not given, write it and mark
+   that line `[ASSUMED — confirm before publishing]`.
+
+**Nothing unsourced and unmarked ships.** A marked guess is a question for the owner. An unmarked
+guess is a promise they get held to.
+
+> This rule is wider than it used to be for a reason. In testing, a run of this skill published
+> "the connection is read-only" about a fintech product, and another asserted that a mechanic
+> keeps every removed part on a labeled tray. Neither is a number, so a numbers-only rule waved
+> both through. Both are promises somebody would have been held to.
+
+### When you cannot ask
+
+If you are running unattended, or inside someone else's workflow, and the questions below cannot
+be answered: **do not stop, and do not assume silently.** State the questions, answer each with
+the most defensible assumption you can support, mark them, and put them in an `## Assumptions`
+block at the top of what you deliver. The reader needs to see the guesses before they see the work.
 
 ---
 
@@ -206,15 +236,6 @@ One file: `content-calendar-YYYY-MM.md`.
 Write the file into the folder you are working in, and say the path when you hand it over.
 
 Then repeat the block for every piece. One file, everything in it, nothing left as a prompt.
-
----
-
-## One rule that is not negotiable
-
-**Do not invent proof.** No fabricated numbers, results, testimonials or "a client told me"
-stories. If you want a piece to carry a result and you do not have one you can stand behind,
-write the mechanism instead — explain *how* the result happens. It reads as more credible than
-a statistic the reader cannot check, and it does not leave you defending a number you made up.
 
 ---
 
