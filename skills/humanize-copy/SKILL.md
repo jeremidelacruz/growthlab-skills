@@ -173,20 +173,25 @@ lively. That is what `product-marketing.md` is for.
 
 ## Scoring
 
-Rate 1–10 on each. **Pass mark: 42/60.**
+Rate 1–10 on each. **Pass mark: 42/60.** Write a half-sentence of justification next to each
+number — a score you cannot justify is a number you picked, not a reading.
 
-| Dimension | The question |
-|-----------|--------------|
-| Directness | Does it state things, or announce that it is about to? |
-| Rhythm | Varied and natural, or metronomic? |
-| Trust | Does it respect the reader, or over-explain? |
-| Authenticity | Could you guess who wrote it, or could it be anyone? |
-| Density | Is any sentence cuttable without loss? |
-| Voice | Would a specific person write this? |
+| Dimension | 1–3 | 4–6 | 7–10 |
+|---|---|---|---|
+| **Directness** | Most claims arrive wrapped in a setup or a hedge | Mostly direct, occasional hedge | Claims land first, unhedged |
+| **Rhythm** | Three or more consecutive sentences within ~3 words of the same length | Some variation | Lengths visibly differ; at least one deliberate short sentence |
+| **Trust** | Superlatives or claims with no source | Measured, sourced where it matters | A specific fact, or a mechanism explained |
+| **Authenticity** | Swap the brand name and nothing changes | Recognizably the category | Recognizably this business |
+| **Density** | A sentence could be cut with no loss | Nothing obviously padded | Every sentence advances the idea |
+| **Voice** | No position taken | Mild personality | Someone with an opinion wrote this |
 
-Below 42: name the two lowest dimensions, rewrite for those, re-score. Three passes maximum,
-then hand it back marked `NEEDS REVIEW — 38/60, weakest: Density, Voice` rather than shipping
-it as if it passed.
+**The honest limit.** This is a structured judgment, not a measurement. It reliably separates a
+30 from a 50 and tells you nothing useful between 44 and 46. Treat 42 as the line under which you
+should not hand the text over — not as a certification you can wave at someone.
+
+Below the line: name the two lowest dimensions, rewrite for those specifically, re-score. Three
+passes maximum, then hand it back marked `NEEDS REVIEW — 38/60, weakest: Density, Voice` rather
+than shipping it as if it passed.
 
 ---
 
@@ -207,18 +212,27 @@ A rule with no off-switch will eventually ruin something good.
 
 ## Output
 
-Return three things, in this order:
+Return these, in this order. If you had to assume anything (Step 1 with no context file, an
+unknown format or channel), the assumptions block comes first — the reader needs the guesses
+before the work.
 
 ```
+### Assumptions
+<only if you had to make any; one line each, or omit the block entirely>
+
 ### Rewritten
 <the text, ready to use>
 
 ### Score
-Directness 8 · Rhythm 7 · Trust 8 · Authenticity 7 · Density 8 · Voice 7 — 45/60 ✅
+Directness 8 · Rhythm 7 · Trust 8 · Authenticity 7 · Density 8 · Voice 7 — 45/60 PASS
+<half a sentence per dimension, justifying it>
 
 ### What changed
-<two or three lines: which tells dominated the original and what you did about them>
+<name the tells that dominated the original and what you did about each; as long as it takes>
 ```
+
+Use `PASS` or `NEEDS REVIEW` as words. No check marks: T13 forbids decorative emoji, and a
+skill that breaks its own rule in its own output template has no standing to enforce it.
 
 ---
 

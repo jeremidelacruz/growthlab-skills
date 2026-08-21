@@ -105,6 +105,11 @@ without thinking. A default set that works for most businesses:
 Adjust the mix to the goal: a launch leans Prove and Position, a quiet stretch leans Teach.
 Write the mix down. It is what stops week two from being five sales posts.
 
+**The percentages will not divide evenly, and that is fine.** Six pieces cannot express
+40/25/20/15. Treat the mix as an ordering, not arithmetic: **most** pieces in the biggest pillar,
+**at least one** in every pillar, **never more than half** in any single one. At six pieces that
+lands near 3/1/1/1. Write the real counts in the header, not the percentages you aimed at.
+
 ### Step 3 — Build the calendar
 
 Pick **one channel** and a cadence you could sustain for six months, not one. Three good pieces
@@ -112,7 +117,10 @@ a week beats seven rushed ones.
 
 For each slot decide: **date . pillar . format . topic . call to action.**
 
-Two formats, alternating:
+Two formats. Alternate them as a default, and break the alternation when the content asks for
+it — a carousel needs an idea with parts, and forcing one on a piece that doesn't have parts
+produces eight slides of filler. Roughly a third carousels is a healthy ratio for an account
+that has never posted.
 
 - **Feed post** — single image or text, one idea
 - **Carousel** — one idea per slide, 5 to 8 slides
@@ -157,7 +165,7 @@ inventing a palette.
 
 - [ ] Every piece has one call to action, and it is a thing to do
 - [ ] No two pieces open with the same phrase or the same hook formula
-- [ ] The pillar mix matches what you set in Step 2
+- [ ] Every pillar appears at least once, and no pillar takes more than half the pieces
 - [ ] Every number, result or case is real — nothing invented to make a post land better
 - [ ] Nothing from the "must never appear" list in Step 1 got in
 - [ ] Read three captions aloud. If you stumble, rewrite that line
@@ -188,10 +196,14 @@ One file: `content-calendar-YYYY-MM.md`.
 
 **Hashtags:** #... #...
 
+**Slides:** <carousels only — one line per slide, 15 words max each>
+
 **Image:** <one or two sentences>
 
 **Notes:** <anything the scheduler needs to know>
 ```
+
+Write the file into the folder you are working in, and say the path when you hand it over.
 
 Then repeat the block for every piece. One file, everything in it, nothing left as a prompt.
 

@@ -75,6 +75,8 @@ Also ask for, if they exist:
 - The **source logo files** (`.svg`, `.ai`, `.eps`, `.pdf`) — you will need these; see Step 3.
 - The **font files** (`.otf`, `.ttf`) or the licence they hold.
 
+**Voice from a website, with no manual.** The `## Voice` section wants a tagline, tone words and banned words. A site rarely states these — it demonstrates them. Read the actual copy, name the pattern you observe, and mark every line of it `INFERRED`, with the evidence: *"Tone: plain, first-person, no hedging — INFERRED from the homepage and three essays."* Naming an observed pattern is legitimate work. Presenting it as brand law nobody wrote is not.
+
 If the user has more than one source, reconcile them and record which won. A printed manual and a live site frequently disagree. The manual is authoritative for print, the site for digital — say which, do not silently average them.
 
 ---
@@ -99,6 +101,19 @@ Never proceed on a guess without labelling it as one.
 A live site is not a lower-fidelity PDF — for **digital** deliverables it is the *higher* authority, because it is the thing that actually renders. The computed styles the browser resolves are the ground truth: not what a manual says the blue should be, but what the blue **is** on screen right now. Capture that, don't approximate it.
 
 Do this with a real headless browser (Playwright), not by taking a screenshot and eyedropping it — a screenshot reintroduces exactly the quantization and anti-aliasing errors that Step 1 exists to avoid. The runnable script is in `references/extraction-cookbook.md` §9; here is what to capture and why.
+
+**If you have no browser, you are not stuck — you are one rung down.** The authority ladder for a website, best first:
+
+1. **Headless browser, computed styles** — the ground truth. Values are VERIFIED. Multi-viewport possible.
+2. **Fetch the HTML and the linked stylesheets, read the declared CSS.** No browser needed. You get declared values, not computed ones, so the cascade is unresolved and you cannot do viewports. Mark values VERIFIED only when a single declaration is unambiguous, APPROX when more than one rule could win.
+3. **Fetch the font files and read their `name` table.** A site that aliases its typeface (`font-family: v`) will defeat the computed-style read too; downloading the woff2 and reading its internal name is the only way to learn the real family. Do this whenever the family name looks like an alias.
+4. **Ask the owner.** Always available, and better than a confident guess.
+
+**Never** eyedrop a screenshot to recover a hex. That is off the ladder, not at the bottom of it.
+
+**When the site exposes no `--var` tokens** — which is most of the web — say so in the provenance line and work from declared or computed values instead. The absence of a token layer is a fact about the site, not a failure of the capture.
+
+**When you cannot do multiple viewports**, capture what you can and mark the Typography and Spacing values `SINGLE-VIEWPORT` with the width you used. A scale recorded at one width and labelled as such is useful; the same scale presented as universal is wrong.
 
 **Capture at three viewports.** A design system is responsive, so a single width tells you a fraction of it. Render the same page at:
 
@@ -403,11 +418,14 @@ Do not hand over `design.md` until it passes this self-check. State the result o
 | **Checklist is falsifiable** | Fewer than one item that could be mechanically checked against a deliverable |
 | **Provenance is recorded** | A value cannot be traced to a source (PDF page N, CSS variable, user statement) |
 | **Guesses are labelled** | Any `APPROX` / `UNVERIFIED` / `PROPOSED` value is unmarked |
+| **Every prose rule traces to a source** | A Do/Don't row, a voice adjective, a tone keyword or a logo prohibition that nobody stated, presented unmarked. Mark inferred ones `INFERRED` and say what you inferred them from |
 | **Tokens match the manual** | (If `design-tokens.json` was emitted) a hex, font, or size in the JSON differs from `design.md`, or a DTCG alias `{path}` points at a token that does not exist |
 
 The orphan-color check is worth automating — it catches the most common regression (someone edits Do/Don't and introduces a hex that was never in the palette). A script for it is in `references/extraction-cookbook.md`.
 
 If a check fails, fix it or mark the value. **Never resolve a failed check by deleting the check.**
+
+**What a failure means at handoff.** A `design.md` with unresolved checks is not finished, and the person receiving it cannot tell unless you say so. Hand it over with the count and the list: *"3 checks unresolved — logo vector missing, two hexes APPROX. Do not use this for print until they close."* Silence reads as verified.
 
 ---
 

@@ -85,7 +85,21 @@ differentiator, customer language, tone rules, palette (exact hex), fonts, logo 
 
 - Missing `product-marketing.md` → stop, run the `product-marketing-md` skill first.
 - Missing `design.md` → stop, run the `design-md` skill first.
-- Never invent what the files don't say. Ask the user instead.
+- Never invent what the files don't say. See "The source rule" above.
+
+**Validate before you trust.** A file that exists is not a file that is correct. Check every
+value you pulled:
+
+- **Every hex matches `^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$`.** A value that fails
+  is corrupt, not missing — CSS drops an invalid custom property silently and you ship a page
+  with an unstyled CTA and no error anywhere.
+- **Every font has a name you can look up**, and you know whether it is free, licensed, or
+  neither.
+- **Every referenced asset path exists.** A logo rule pointing at a file that isn't there is a
+  rule you cannot follow.
+
+Anything that fails: **stop and surface it.** Say which value, in which file, and what is wrong
+with it. Do not repair it by guessing the intended value, and do not pass it through.
 
 ### Step 1 — Capture the campaign inputs
 
@@ -150,10 +164,32 @@ Build rules, in order of importance:
 4. **Form in the first viewport** (paid cold traffic default) with hidden UTM fields
    (`utm_source/medium/campaign/content/term`) populated by a small JS snippet from the URL —
    plus `fbclid`/`gclid` capture if present.
-5. **Performance** — target LCP under 2.5s: one optimized image above the fold,
-   `font-display: swap`, reserve space for anything that loads late (CLS <0.1).
-6. **A thank-you state** — either a `gracias.html` or an inline confirmation block, saying
-   what happens next. The conversion event fires here.
+5. **The form has to go somewhere.** A page that cannot capture a lead is not a landing page,
+   and this is the step most often left half-done. Ask for the destination before you build; if
+   you cannot ask, pick one, implement it, and mark it `[ASSUMED]`:
+   - a form endpoint URL (`<form action="…" method="post">`), or
+   - an embed/script the platform provides, or
+   - `mailto:` as an explicit stopgap, labelled as one.
+
+   Whichever it is, say it out loud in your handoff. A `TODO` buried in the HTML is not a handoff.
+6. **Name the conversion event.** Declare it once and use it in both the page and the handoff —
+   default `dataLayer.push({event: 'lead_submit'})`. If you invent a different name and never say
+   so, the tag manager trigger in Step 6 will not match and the page will look like it converts
+   zero.
+7. **Performance** — target LCP under 2.5s: one optimized image above the fold, reserve space for
+   anything that loads late (CLS <0.1).
+8. **Fonts: pick one and say which.** Rule 1 forbids CDN dependencies and `design.md` may specify
+   a web font. Those conflict, so decide explicitly rather than silently dropping the brand:
+   - **System stack** — fastest, no dependency, and the page does *not* render in the brand
+     typeface. Say so in the handoff.
+   - **Embed as base64** in the `<style>` block — keeps rule 1 and keeps the brand, costs weight.
+   - **Link the font CDN** — breaks rule 1 knowingly. Acceptable if the page will always be
+     online; never for a file meant to open from a double-click.
+
+   `font-display: swap` only means something if a web font actually loads. Do not write it into
+   a page that has none.
+9. **A thank-you state** — either a `gracias.html` or an inline confirmation block, saying what
+   happens next. The conversion event from rule 6 fires here.
 
 ### Step 5 — QA gate (do not send traffic without it)
 
@@ -163,6 +199,17 @@ Build rules, in order of importance:
 - [ ] Form ≤3 fields, visible labels, keyboard types match inputs
 - [ ] Text contrast ≥4.5:1, tap targets ≥48px, no horizontal scroll
 - [ ] Every number on the page is one you can defend. No invented stats, ever.
+- [ ] **Every claim on the page is one you can defend.** Walk the FAQ, the how-it-works steps and
+      the thank-you copy line by line: turnaround times, "read-only", "secure", "cancel anytime",
+      what is included. If a line is not in the context files and nobody told you, cut it or mark
+      it. The FAQ is where invented claims collect, because the section demands answers the
+      context files rarely contain.
+- [ ] Every hex and font from `design.md` passed the Step 0 validation
+- [ ] The form posts somewhere real, and you said where in the handoff
+
+**Write the filled gate into the output folder** as `qa-gate.md`, with the date and who ran it.
+A checklist that lives only in a chat reply is not evidence — the next person to open the folder
+has no way to know it was ever run.
 
 ### Step 6 — Publish and wire
 
