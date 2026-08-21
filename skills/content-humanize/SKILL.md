@@ -1,18 +1,13 @@
 ---
 name: content-humanize
 description: >
-  A humanization gate for AI-drafted marketing copy. Sweeps the 40 most common
-  machine-writing tells (from humanizalo, MIT), then adds what an agency learns
-  shipping real copy: an es-MX-first pattern library, five format profiles with
-  their own passing thresholds and character budgets (social, ads, web, email, doc),
-  truth-and-framing hard rules that stop the model from inventing figures while
-  "adding soul", a POV check, an es-MX locale gate, a bundle-level repetition pass,
-  an anti-overcorrection section, and a deterministic pre-check script so the score
-  is anchored on counted evidence instead of self-report. Triggers on:
-  "humanize this copy", "this sounds like AI", "make this sound human", "AI writing
-  tells", "does this read like AI", "copy gate", "de-slop this copy", "humanizar copy",
-  "suena a IA", "quitar muletillas de IA", "score de humanización", "gate de copy".
-  Self-contained: no other skills required. Pairs with `product-marketing-md`.
+  Use when text a model drafted is about to be read by a customer, a prospect or an
+  audience — captions, ads, landing copy, emails, proposals, reports. Also when someone says
+  a text "sounds like AI", "sounds like ChatGPT", reads flat, or when a batch of copy needs to
+  hold one voice across every piece.
+  Triggers on: "humanize this copy", "make this sound human", "does this read like AI",
+  "suena a IA", "humaniza este texto", "quita las muletillas de IA", "copy gate".
+  Self-contained: no other skills required.
 version: 0.1.0
 author: GrowthLab (growthlab.mx)
 license: MIT
@@ -284,7 +279,7 @@ mangling good copy:
 **Bundle verdict:**
 
 ```
-✅ GATE PASADO — <N> bloques · score medio <X>/60 · <N> en revisión manual
+GATE PASADO — <N> bloques · score medio <X>/60 · <N> en revisión manual
    Reglas duras: sin cifras inventadas · sin no-negociables de marca · sin ancla de relleno
    Bundle: sin frase ancla repetida ≥3 · marca no abre todos los bloques
    Pre-check: <hits antes> → <hits después>
@@ -293,7 +288,7 @@ mangling good copy:
 or
 
 ```
-⛔ GATE NO PASADO — <N> bloques bajo umbral · <N> hits de regla dura
+GATE NO PASADO — <N> bloques bajo umbral · <N> hits de regla dura
    Bloqueantes: <lista>
 ```
 

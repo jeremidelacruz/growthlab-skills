@@ -1,15 +1,12 @@
 ---
 name: landing-md
 description: >
-  Build a complete, self-contained landing page (one `index.html`) from your two context
-  files — `product-marketing.md` (what you sell, to whom) and `design.md` (how you look).
-  Triggers on: "build my landing page", "landing page from my context files",
-  "hazme una landing", "construir mi landing page", "landing para mi campaña",
-  "página de captación", "landing that matches my ad", "landing con mis dos archivos".
-  Writes conversion copy with message match against your ad, applies your brand rules,
-  sources a hero image, renders a single mobile-first HTML file, and gates everything
-  through a pre-launch QA checklist. Self-contained: no other skills required.
-  Reads the two context files the set is built on: `product-marketing.md` and `design.md`.
+  Use when paid traffic needs somewhere to land and there is no page yet, or the existing
+  page does not match the ad. Also when a landing must be one self-contained file that can be
+  hosted anywhere, and must pass a pre-launch check before any money is spent on it.
+  Triggers on: "build my landing page", "landing for my campaign", "página de captación",
+  "landing de captación", "necesito una landing", "landing that matches my ad".
+  Self-contained: no other skills required.
 version: 0.2.0
 author: GrowthLab (growthlab.mx)
 license: MIT

@@ -1,13 +1,11 @@
 ---
 name: social-calendar
 description: >
-  Plan and write two weeks of social content for one channel: four content pillars, a dated
-  calendar, and ready-to-publish copy for feed posts and carousels, with a short check before
-  anything is scheduled. Output is one markdown file.
+  Use when a business has to start posting and nothing is written yet, or when content
+  gets drafted one post at a time and the voice drifts. Also when someone has topics but no
+  calendar, or a calendar but no finished copy.
   Triggers on: "plan my social content", "content calendar", "write my social posts",
-  "editorial calendar", "two weeks of content", "calendario de contenido",
-  "planea mis publicaciones", "posts para redes", "contenido para dos semanas".
-  A starter plan, not a full content operation — see "What this skill does not do".
+  "editorial calendar", "calendario de contenido", "planea mis publicaciones", "posts para redes".
   Self-contained: no other skills required.
 version: 1.0.0
 author: GrowthLab (growthlab.mx)

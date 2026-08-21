@@ -1,14 +1,12 @@
 ---
 name: design-md
 description: >
-  Convert a brand identity manual (PDF, images, or a live website) into a `design.md`
-  file that any LLM can read and respect. Triggers on: "create design.md",
-  "brand manual to markdown", "make my brand guidelines AI-readable",
-  "convert identity manual", "extract brand colors and fonts", "brand tokens from PDF",
-  "turn our style guide into rules for Claude", "capture a live site's design system",
-  "emit W3C design tokens", "make a design-tokens.json". Extracts exact hex values, real embedded
-  font names (even from vectorized PDFs), logo rules, and voice — then emits a
-  self-verifiable rules file, and optionally a machine-readable W3C design-tokens.json.
+  Use when an LLM needs to respect a brand it has never seen — or when a deliverable came
+  back off-brand, colors were guessed, or a font was invented. Also when a brand identity lives
+  only in a PDF manual, a website, or someone's head, and needs to become rules a model can
+  check itself against.
+  Triggers on: "design.md", "brand manual to markdown", "make my brand guidelines AI-readable",
+  "extract brand colors and fonts", "design tokens", "manual de identidad", "tokens de marca".
   Self-contained: no other skills required.
 version: 0.2.0
 author: GrowthLab (growthlab.mx)
