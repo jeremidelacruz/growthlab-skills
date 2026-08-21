@@ -27,7 +27,7 @@ license: MIT
 
 **No skill dependencies.** This skill never calls another skill. It *reads* two optional context
 files, `product-marketing.md` and `design.md`, and works without them — see Step 0. It pairs with
-`humanize-copy` as the copy gate; if you do not have it, the embedded checklist in Step 2 covers
+`content-humanize` as the copy gate; if you do not have it, the embedded checklist in Step 2 covers
 the essentials.
 
 ---
@@ -38,7 +38,7 @@ This skill is one of five in the same repo. Two of them write a context file; th
 
 `product-marketing-md` writes `product-marketing.md` (what you sell, to whom, why they buy).
 `design-md` writes `design.md` (how you look and how you sound). Those two files are read by
-`landing-md`, `social-calendar` and `humanize-copy`.
+`landing-md`, `social-calendar` and `content-humanize`.
 
 **You need none of them to run this one.** They are separate downloads from
 [github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills),
@@ -161,7 +161,7 @@ how it works → proof → FAQ → final CTA. Adjust to the offer, keep the logi
 **Microcopy:** visible label on every field, errors that say the cause and the fix, and a
 thank-you message that says what happens next and when.
 
-**Humanization gate.** If `humanize-copy` (this repo) is installed, run the full rubric
+**Humanization gate.** If `content-humanize` (this repo) is installed, run the full rubric
 (threshold 42/60).
 If not, the minimum embedded pass: no em dashes in the copy, no "no es X, es Y" constructions,
 no sentence openers like "En un mundo donde", vary sentence length, cut every adverb that
@@ -300,5 +300,5 @@ GrowthLab-original text. While writing our internal landing tooling we studied a
 (without re-hosting): **UI/UX Pro Max** by Next Level Builder (MIT) for its style/palette/
 typography decision databases, **impeccable** (Apache 2.0) for its anti-slop HTML production
 standards, and **huashu-design** by alchaincyf (MIT) for its self-contained HTML craft.
-The copy gate pairs with **`humanize-copy`** (this repo), whose scored audit loop is itself
+The copy gate pairs with **`content-humanize`** (this repo), whose scored audit loop is itself
 adapted from **humanizalo** by Hainrixz (github.com/Hainrixz/humanizalo, MIT).

@@ -77,6 +77,13 @@ see `references/worked-examples.md`):
 
 ## Process
 
+### When you cannot ask
+
+If you are running unattended, or inside someone else's workflow, and something below cannot be
+answered: **do not stop, and do not assume silently.** State the question, answer it with the most
+defensible assumption you can support, mark it, and put it in an `## Assumptions` block at the top
+of what you deliver. The reader needs to see the guesses before they see the work.
+
 ### Step 0 — Pick the format profile
 
 The profile decides which rules apply and what score the copy must clear. Picking wrong is the
@@ -225,6 +232,11 @@ Score every block on the 6 dimensions below, then:
 | **Authenticity** | Could be any brand in any category | Recognizable niche voice | Unmistakably this brand in this category |
 | **Density** | Padded, ideas restated, low signal per word | Reasonable | Every sentence advances the idea |
 | **Soul** | Institutional, no personality | Mild personality | A person wrote this, and you could guess who |
+
+**The honest limit.** This is a structured judgment, not a measurement. It reliably separates a
+30 from a 50 and tells you nothing useful between 44 and 46. Write half a sentence of
+justification next to each number — a score you cannot justify is a number you picked to pass.
+Treat the threshold as the line under which you do not hand the text over, not as a certification.
 
 **Thresholds:** `ads` 45/60 · everything else 42/60. A hard-rule hit (Step 4) blocks at any score.
 

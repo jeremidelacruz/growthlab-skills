@@ -11,7 +11,7 @@ GrowthLab-original skills — each one self-contained, MIT-licensed, and safe to
 | `product-marketing-md` | Turn scattered knowledge about your product and your customer into a `product-marketing.md` context file any LLM reads before it writes ads, copy, emails, or posts. Interviews you (or auto-drafts from your site/repo), captures verbatim customer language, and enforces one rule: no invented numbers. Pairs with `design-md`. | [product-marketing-md/SKILL.md](product-marketing-md/SKILL.md) |
 | `design-md` | Convert a brand identity source — PDF manuals + live sites + W3C tokens — into a `design.md` rules file any LLM can read and verify itself against, plus an optional DTCG `design-tokens.json`. Extracts exact hex values and real embedded font names even from vectorized PDFs. | [design-md/SKILL.md](design-md/SKILL.md) |
 | `landing-md` | Build a complete, self-contained landing page (one `index.html`) from your two context files: conversion copy with message match, your brand rules applied, hero image sourced, mobile-first, plus a pre-launch QA gate. | [landing-md/SKILL.md](landing-md/SKILL.md) |
-| `humanize-copy` | Rewrite AI-drafted text so it reads like a person wrote it: the 16 most common tells, a rewrite pass, a voice pass, and a six-dimension score with a loop until it passes. One text at a time. | [humanize-copy/SKILL.md](humanize-copy/SKILL.md) |
+| `content-humanize` | Rewrite AI-drafted text so it reads like a person wrote it: the 16 most common tells, a rewrite pass, a voice pass, and a six-dimension score with a loop until it passes. One text at a time. | [content-humanize/SKILL.md](content-humanize/SKILL.md) |
 | `social-calendar` | Turn two weeks, one channel and a few topics into finished content: pillars, dated calendar, and ready-to-publish copy for feed posts and carousels. One markdown file. | [social-calendar/SKILL.md](social-calendar/SKILL.md) |
 
 ---
@@ -24,7 +24,7 @@ Two skills write a context file. Three read it.
 product-marketing-md ──> product-marketing.md ─┐
                                                ├──> landing-md      (the page)
 design-md ─────────────> design.md ────────────┤──> social-calendar (two weeks) 
-                                               └──> humanize-copy   (any draft)
+                                               └──> content-humanize   (any draft)
 ```
 
 **No skill calls another skill.** Each one runs alone: when a context file is missing it asks

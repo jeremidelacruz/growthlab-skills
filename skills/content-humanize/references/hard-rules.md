@@ -10,7 +10,36 @@ a number and a Tuesday.
 
 ---
 
-## Rule 1 · No invented figures, cases or results
+## Rule 1 · No invented figures, cases or results — **and no invented claims**
+
+**The claims half is the one that actually catches things.** Seven independent test runs of these
+skills produced zero invented figures and invented claims in every single run. The numbers rule
+works. On its own it guards the wrong door.
+
+A claim is anything a reader could check and find false, that is not a number:
+
+| Category | Example that shipped in testing |
+|---|---|
+| How the service works | "the connection is read-only" — a security property, about a fintech |
+| What is included | "the general service covers these nine points" |
+| Operational practice | "we keep every removed part on a labeled tray" |
+| Turnaround, guarantee, policy | "we reply in under five minutes" |
+| What a competitor believes, charges or is bad at | "their economics depend on filling the class" |
+| What the customer feels or fears | invented psychology, presented as insight |
+
+Every one passed a numbers-only gate. Every one is a promise the business gets held to — at the
+counter, in a review, or in a regulator's inbox. **A fabricated operational claim is worse than a
+fabricated statistic**, because nobody asks for the source of a sentence that sounds like
+housekeeping.
+
+Same three moves as for a figure: **cite it, cut it, or mark it** `[ASSUMED — confirm before
+publishing]`. Nothing unsourced and unmarked ships. When a deliverable structurally requires the
+claim — an FAQ, a "how it works" section, a positioning post — that is exactly when it gets
+marked, not when it gets waved through.
+
+---
+
+## Rule 1b · Figures
 
 **A number ships only if the person who owns the data validated it, or it comes from a citable
 public source.**

@@ -24,7 +24,7 @@ license: MIT
 
 **No skill dependencies.** This skill never calls another skill. It *reads* two optional context
 files, `product-marketing.md` and `design.md`, and works without them — see Step 1. It pairs with
-`humanize-copy` as a final gate at Step 6 if you have it.
+`content-humanize` as a final gate at Step 6 if you have it.
 
 ---
 
@@ -34,7 +34,7 @@ This skill is one of five in the same repo. Two of them write a context file; th
 
 `product-marketing-md` writes `product-marketing.md` (what you sell, to whom, why they buy).
 `design-md` writes `design.md` (how you look and how you sound). Those two files are read by
-`landing-md`, `social-calendar` and `humanize-copy`.
+`landing-md`, `social-calendar` and `content-humanize`.
 
 **You need none of them to run this one.** They are separate downloads from
 [github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills),
@@ -269,6 +269,6 @@ mobile feeds — are common editorial knowledge documented widely across the soc
 field. No single source is reproduced.
 
 **Pairs with:** `product-marketing-md` and `design-md` (context files, this repo) and
-`humanize-copy` (copy gate, this repo). All three are optional; this skill runs without them.
+`content-humanize` (copy gate, this repo). All three are optional; this skill runs without them.
 
 **External tools:** none. No runtime, no dependencies, no API keys.

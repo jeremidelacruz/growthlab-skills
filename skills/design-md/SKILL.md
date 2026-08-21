@@ -31,7 +31,7 @@ This skill is one of five in the same repo. Two of them write a context file; th
 
 `product-marketing-md` writes `product-marketing.md` (what you sell, to whom, why they buy).
 `design-md` writes `design.md` (how you look and how you sound). Those two files are read by
-`landing-md`, `social-calendar` and `humanize-copy`.
+`landing-md`, `social-calendar` and `content-humanize`.
 
 **You need none of them to run this one.** They are separate downloads from
 [github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills),
