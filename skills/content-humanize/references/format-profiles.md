@@ -9,7 +9,7 @@ Pick the profile in Step 0. It sets the ruleset, the threshold and the character
 | Profile | Threshold | Voice injection | Mess / tangents | Quotable lines | Em dash |
 |---------|-----------|-----------------|-----------------|----------------|---------|
 | `social` | 42/60 | Full | Allowed | Encouraged in the hook | Max 1 per paragraph |
-| `ads` | **45/60** | Constrained | **Off** | **Required** | **Zero** |
+| `ads` | 42/60 **+ budgets** | Constrained | **Off** | **Required** | **Zero** |
 | `web` | 42/60 | Moderate | Off in microcopy | In the hero only | Max 1 per section |
 | `email` | 42/60 | Full in body | Allowed in body | In the subject | Max 1 per email |
 | `doc` | 42/60 | Professional | Off | Off | Max 1 per page |
@@ -49,8 +49,11 @@ question.
 
 ## `ads` — Meta, Google RSA, display
 
-**Threshold is 45/60, not 42.** Ad copy is read by a stranger in under a second with no context;
-there is no room for a piece that is merely acceptable.
+**The gate here is the character budget, not a higher score.** Ad copy is read by a stranger in
+under a second with no context, so it does need a stricter bar — but a 45 instead of a 42 was fake
+precision: the six-dimension score cannot tell 44 from 46, so a three-point bump only looked
+rigorous. The real gate is binary and countable: **every element inside its budget, checked, or it
+does not ship.** Threshold stays 42/60 like everywhere else.
 
 **Rules that dominate**
 
@@ -174,4 +177,4 @@ turns five headlines into variations of the same sentence, it failed.
 A monthly content package contains `social` copy and the `doc` copy of its own calendar. A landing
 build contains `web` copy and the `ads` copy that drives to it. Run each part under its own profile
 and report the scores separately. Never average across profiles: a 44 average hides an ad block
-sitting at 41 under a 45 threshold.
+sitting at 41 under a 42 threshold, or an ad block whose headline runs 47 characters.

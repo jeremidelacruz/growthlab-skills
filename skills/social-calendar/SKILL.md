@@ -133,6 +133,13 @@ without thinking. A default set that works for most businesses:
 Adjust the mix to the goal: a launch leans Prove and Position, a quiet stretch leans Teach.
 Write the mix down. It is what stops week two from being five sales posts.
 
+**When the brief is too thin to fill a pillar, the source rule wins.** Prove wants evidence and
+Position wants a belief the business actually holds; on a one-paragraph brief you will have
+neither. Do not manufacture them to fill the slot. Write the piece as a marked shell — the angle,
+the structure, and `[ASSUMED — confirm before publishing]` on the claim it needs — and tell the
+owner that piece is waiting on them. A labelled hole is a question they can answer in a minute.
+An invented belief is one they find out about from a customer.
+
 **The percentages will not divide evenly, and that is fine.** Six pieces cannot express
 40/25/20/15. Treat the mix as an ordering, not arithmetic: **most** pieces in the biggest pillar,
 **at least one** in every pillar, **never more than half** in any single one. At six pieces that
@@ -202,13 +209,20 @@ inventing a palette.
 
 ## Output
 
-One file: `content-calendar-YYYY-MM.md`.
+One file, named for the **start date**: `content-calendar-YYYY-MM-DD.md`. The day matters —
+a span that crosses a month boundary has no single month, and two runs in the same month would
+otherwise overwrite each other.
+
+**Write it into the folder the person is working in, and say the full path when you hand it
+over.** If you are running as a subagent, your working directory is inherited and is probably not
+where this belongs — ask, or write it beside the context files you read, and say which you did.
+A calendar that lands in a random folder is a calendar nobody finds.
 
 ```markdown
 # Content calendar — March 3 to 16
 
 **Goal:** <the one thing these two weeks are for>
-**Pillars:** Teach 40% · Prove 20% · Position 25% · Human 15%
+**Pillars:** Teach 3 · Position 1 · Prove 1 · Human 1  ← real counts, not the percentages you aimed at
 **Channel and cadence:** <channel, how many per week>
 
 | # | Date | Pillar | Format | Topic | CTA |
@@ -238,6 +252,13 @@ Then repeat the block for every piece. One file, everything in it, nothing left 
 ---
 
 ## What this skill does not do
+
+**It does not work unattended on a thin brief.** This is the honest one. The purpose line
+promises captions you can paste; that holds when you brought real material — what you sell, what
+you believe, something that actually happened. From a one-paragraph brief, obeying the source
+rule strips out nearly everything specific, and what you get is a well-labelled questionnaire
+wrapped around caption skeletons. That is the correct output, and it is not what "paste-ready"
+means. Bring the material, or expect to answer questions.
 
 It plans **two weeks, one channel, two formats**. That is a starter plan, and it stops there on
 purpose:

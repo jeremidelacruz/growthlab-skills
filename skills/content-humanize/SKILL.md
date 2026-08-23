@@ -46,6 +46,10 @@ see `references/worked-examples.md`):
 
 ## Before starting
 
+> **If you cannot ask** — running unattended, or inside someone else's workflow — do not stop at
+> the requirements below. Jump to "When you cannot ask" at the top of Process, state your
+> assumptions, and keep going.
+
 1. **Read `product-marketing.md`** if it exists in the project (also check `.agents/`) — it
    carries the brand's tone, audience, ICP and forbidden topics. Voice comes from that file,
    never from the model's idea of what sounds edgy.
@@ -88,10 +92,16 @@ truncated at 40 characters.
 | Profile | Covers | Threshold | Dominant rules |
 |---------|--------|-----------|----------------|
 | `social` | IG/FB captions, carousels, Reels scripts, Stories, LinkedIn posts | **42/60** | Full voice injection, hook discipline, one CTA |
-| `ads` | Meta primary/headline/description, Google RSA, display | **45/60** | Character budgets first, zero tangents, no first-person mess |
+| `ads` | Meta primary/headline/description, Google RSA, display | **42/60 + budgets** | Every element within its character budget is a hard pass/fail, not a score bump |
 | `web` | Landing sections, FAQ, forms, buttons, errors, thank-you | **42/60** | Clarity over voice, microcopy rules, message match with the ad |
 | `email` | Welcome, nurture, reactivation, post-purchase sequences | **42/60** | Subject + preheader budgets, one idea per email |
 | `doc` | Proposals, monthly reports, decks, audits, briefs | **42/60** | Professional register, honest hedges kept, no jokes |
+
+**If you do not know the channel, do not guess silently.** Ask. If you cannot ask, default to
+`web` — it is the least destructive: it keeps clarity over voice and imposes no character budget
+you might be violating without knowing. Mark the choice `[ASSUMED]` in your Assumptions block and
+say what would change if it is wrong. Picking a profile by how the text *looks* is a hunch, and
+the profile decides which rules apply.
 
 Full rules, character budgets and per-profile exceptions: `references/format-profiles.md`.
 
@@ -109,10 +119,10 @@ is what makes a 30-post package drift tonally):
 ### Step 2 — Deterministic pre-check (run the script before reading)
 
 ```bash
-python .claude/skills/content-humanize/check_tells.py <file-or-dir> --profile social --lang es
+python <ruta-de-esta-skill>/check_tells.py <file-or-dir> --profile social --lang es
 
 # or pipe a draft through stdin
-cat draft.md | python .claude/skills/content-humanize/check_tells.py - --profile ads --brand "Nombre"
+cat draft.md | python <ruta-de-esta-skill>/check_tells.py - --profile ads --brand "Nombre"
 ```
 
 Options: `--profile {social,ads,web,email,doc}` · `--lang {es,en,auto}` · `--brand "Nombre"`
@@ -141,6 +151,13 @@ Work through the five categories against `references/patterns-es-mx.md` (default
 | E · Communication artifacts | P32–P40 | Cut chatbot scaffolding, hedge stacks and meta-commentary outright |
 
 ### Step 4 — Truth and framing (hard rules — these override every other instruction)
+
+**When you do not know the mechanism either.** The rule says: no figure you cannot source, so
+rewrite around the mechanism instead. That assumes you know how the thing works and are only
+missing numbers. On a thin brief you have neither. Then write around what you *do* have that is
+true: **the reader's situation.** The Sunday spent hunting receipts is real without knowing a
+single thing about the product's architecture. Specificity about the reader is always available
+and never a fabrication.
 
 The upstream tells the model to "have opinions" and "be specific". Applied without a brake, that
 produces invented case studies. These rules win over any stylistic advice in this skill.
@@ -194,7 +211,7 @@ there is. Inject voice from the sources loaded in Step 1:
 **Where the voice comes from matters.** For personal-brand content the angle belongs to the
 author and gets co-created with them. The model supplies the craft, not the life.
 
-### Step 7 — Bundle pass (never skippable)
+### Step 7 — Bundle pass (never skippable when there is a bundle)
 
 Per-piece scoring is blind to the failure mode that actually got copy rejected by a client. Run
 these across the whole wave, not inside one block:
@@ -233,7 +250,12 @@ Score every block on the 6 dimensions below, then:
 justification next to each number — a score you cannot justify is a number you picked to pass.
 Treat the threshold as the line under which you do not hand the text over, not as a certification.
 
-**Thresholds:** `ads` 45/60 · everything else 42/60. A hard-rule hit (Step 4) blocks at any score.
+**Threshold: 42/60 for every profile.** There used to be a stricter 45 for `ads`; it was removed
+because this instrument cannot tell 44 from 46, so a three-point bump was fake precision dressed
+as rigour. What `ads` gets instead is a real gate: **every element inside its character budget,
+checked, or it does not ship.** That is binary and countable, which a score is not.
+
+A hard-rule hit (Step 4) blocks at any score.
 
 ---
 
@@ -265,30 +287,34 @@ mangling good copy:
 
 ## Output
 
+The labels below are English because this file is. **The copy itself keeps its own language** —
+you are humanizing Spanish, the rewritten block comes back in Spanish. Localize these labels if
+that suits your team; just keep them consistent across a bundle.
+
 **Format (per block):**
 
 ```
-### <ID / slot del bloque>
+### <block ID / slot>
 
 <copy humanizado, listo para publicar>
 
 **Score:** [47/60] — Directness 8, Rhythm 8, Trust 7, Authenticity 8, Density 8, Soul 8
-**Cambios clave:** <1–2 líneas: qué patrón dominaba y qué se hizo>
+**What changed:** <1–2 lines: which tells dominated, and what you did about them>
 ```
 
 **Bundle verdict:**
 
 ```
-GATE PASADO — <N> bloques · score medio <X>/60 · <N> en revisión manual
+GATE PASSED — <N> blocks · mean score <X>/60 · <N> flagged for review
    Reglas duras: sin cifras inventadas · sin no-negociables de marca · sin ancla de relleno
-   Bundle: sin frase ancla repetida ≥3 · marca no abre todos los bloques
+   Bundle: no anchor phrase repeated across 3+ pieces · brand does not open every block
    Pre-check: <hits antes> → <hits después>
 ```
 
 or
 
 ```
-GATE NO PASADO — <N> bloques bajo umbral · <N> hits de regla dura
+GATE FAILED — <N> blocks below threshold · <N> hard-rule hits
    Bloqueantes: <lista>
 ```
 

@@ -135,7 +135,7 @@ Do this with a real headless browser (Playwright), not by taking a screenshot an
 
 1. **Headless browser, computed styles** — the ground truth. Values are VERIFIED. Multi-viewport possible.
 2. **Fetch the HTML and the linked stylesheets, read the declared CSS.** No browser needed. You get declared values, not computed ones, so the cascade is unresolved and you cannot do viewports. Mark values VERIFIED only when a single declaration is unambiguous, APPROX when more than one rule could win.
-3. **Fetch the font files and read their `name` table.** A site that aliases its typeface (`font-family: v`) will defeat the computed-style read too; downloading the woff2 and reading its internal name is the only way to learn the real family. Do this whenever the family name looks like an alias.
+3. **Fetch the font files and read their `name` table.** **This one is not a fallback — it outranks rung 1 whenever the family name is an alias.** A site that declares `font-family: v` defeats the computed-style read exactly as it defeats the declared one: the browser returns `"v"`, which is not a typeface. Downloading the woff2 and reading its internal `name` table is the only way to get the real family. **Rule: if the declared or computed family is a single letter, a short nonsense token, or anything you could not look up, go read the font file before you write a font name anywhere.** A run of this skill recovered `Valkyrie C4 v1.117` this way, on a site where the top rung would have produced a worse answer.
 4. **Ask the owner.** Always available, and better than a confident guess.
 
 **Never** eyedrop a screenshot to recover a hex. That is off the ladder, not at the bottom of it.
@@ -143,6 +143,8 @@ Do this with a real headless browser (Playwright), not by taking a screenshot an
 **When the site exposes no `--var` tokens** — which is most of the web — say so in the provenance line and work from declared or computed values instead. The absence of a token layer is a fact about the site, not a failure of the capture.
 
 **When you cannot do multiple viewports**, capture what you can and mark the Typography and Spacing values `SINGLE-VIEWPORT` with the width you used. A scale recorded at one width and labelled as such is useful; the same scale presented as universal is wrong.
+
+**When you never rendered at all** — you read declared CSS and nothing painted a pixel — the label is `DECLARED-ONLY`, not `SINGLE-VIEWPORT`. There was no width. Say so: the cascade is unresolved, media queries were never evaluated, and any value that depends on either is a reading of the source, not of the page.
 
 **Capture at three viewports.** A design system is responsive, so a single width tells you a fraction of it. Render the same page at:
 
@@ -447,7 +449,19 @@ Do not hand over `design.md` until it passes this self-check. State the result o
 | **Checklist is falsifiable** | Fewer than one item that could be mechanically checked against a deliverable |
 | **Provenance is recorded** | A value cannot be traced to a source (PDF page N, CSS variable, user statement) |
 | **Guesses are labelled** | Any `APPROX` / `UNVERIFIED` / `PROPOSED` value is unmarked |
-| **Every prose rule traces to a source** | A Do/Don't row, a voice adjective, a tone keyword or a logo prohibition that nobody stated, presented unmarked. Mark inferred ones `INFERRED` and say what you inferred them from |
+| **Every prose rule traces to a source** | A Do/Don't row, a voice adjective, a tone keyword or a logo prohibition that nobody stated, presented unmarked |
+
+**How to mark a prose rule.** The Do/Don't table wants rows that are checkable, and this table
+wants them sourced. Those pull against each other, and without a place to put the mark,
+checkability wins and an inference ships as brand law. So the schema has a third column:
+
+| Do | Don't | Source |
+|---|---|---|
+| Write headings in lowercase | Title Case anything | Manual p.12 |
+| Keep sentences under 20 words | Stack clauses | `INFERRED` — 40 lines of homepage copy |
+
+A row with `INFERRED` in the Source column is still a usable rule. A row with an empty Source
+column is not a rule, it is a guess wearing a table.
 | **Tokens match the manual** | (If `design-tokens.json` was emitted) a hex, font, or size in the JSON differs from `design.md`, or a DTCG alias `{path}` points at a token that does not exist |
 
 The orphan-color check is worth automating — it catches the most common regression (someone edits Do/Don't and introduces a hex that was never in the palette). A script for it is in `references/extraction-cookbook.md`.
