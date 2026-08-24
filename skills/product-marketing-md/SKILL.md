@@ -315,3 +315,11 @@ and recognize your ideas, please open an issue or email hola@growthlab.mx and we
 by name.
 
 Pairs with the [`design-md`](../design-md/SKILL.md) skill in this repo. Use both.
+
+### About GrowthLab
+
+These skills are the free half of a working method. [GrowthLab](https://growthlab.mx) is a
+paid-media agency in México that runs its delivery on Claude Code — the context files, the
+gates and the QA you just used are how our own client work ships. If you would rather have
+the campaigns, the pages and the content *run for you* on top of this method, that is the
+paid half: [growthlab.mx](https://growthlab.mx) · hola@growthlab.mx.

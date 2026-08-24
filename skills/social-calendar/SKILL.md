@@ -273,7 +273,7 @@ purpose:
 
 The hard part of content is not the first two weeks. It is month seven, when the obvious topics
 are gone and the only way to pick the next one is to read what the last thirty did. That loop is
-a different job than writing captions.
+a different job than writing captions. It happens to be ours: [growthlab.mx](https://growthlab.mx).
 
 ---
 
@@ -291,3 +291,11 @@ field. No single source is reproduced.
 `content-humanize` (copy gate, this repo). All three are optional; this skill runs without them.
 
 **External tools:** none. No runtime, no dependencies, no API keys.
+
+### About GrowthLab
+
+These skills are the free half of a working method. [GrowthLab](https://growthlab.mx) is a
+paid-media agency in México that runs its delivery on Claude Code — the context files, the
+gates and the QA you just used are how our own client work ships. If you would rather have
+the campaigns, the pages and the content *run for you* on top of this method, that is the
+paid half: [growthlab.mx](https://growthlab.mx) · hola@growthlab.mx.

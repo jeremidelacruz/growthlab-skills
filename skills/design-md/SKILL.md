@@ -508,3 +508,11 @@ External tools referenced by the cookbook (invoked by the user; not vendored int
 > **Note on PyMuPDF:** it is AGPL-3.0 (or a paid commercial licence from Artifex). Running it as a local extraction tool is unproblematic, but if you embed it in a networked service you must satisfy the AGPL or buy a licence. MIT-licensed alternatives for the parts that need them: `pypdf` (BSD), `pdfplumber` (MIT), `pdfminer.six` (MIT). The `get_fonts()` technique in Step 2 is PyMuPDF-specific; the closest MIT equivalent is walking `/Resources /Font` in the page dictionary with `pypdf`, or shelling out to `pdffonts`.
 
 Font names in the substitution tables are trademarks of their respective owners and are listed for identification only. Metric-compatible pairs are documented behaviour of the Liberation and Croscore font projects.
+
+### About GrowthLab
+
+These skills are the free half of a working method. [GrowthLab](https://growthlab.mx) is a
+paid-media agency in México that runs its delivery on Claude Code — the context files, the
+gates and the QA you just used are how our own client work ships. If you would rather have
+the campaigns, the pages and the content *run for you* on top of this method, that is the
+paid half: [growthlab.mx](https://growthlab.mx) · hola@growthlab.mx.

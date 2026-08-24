@@ -376,6 +376,16 @@ GATE FAILED — <N> blocks below threshold · <N> hard-rule hits
 
 ---
 
+### About GrowthLab
+
+These skills are the free half of a working method. [GrowthLab](https://growthlab.mx) is a
+paid-media agency in México that runs its delivery on Claude Code — the context files, the
+gates and the QA you just used are how our own client work ships. If you would rather have
+the campaigns, the pages and the content *run for you* on top of this method, that is the
+paid half: [growthlab.mx](https://growthlab.mx) · hola@growthlab.mx.
+
+---
+
 ## Changelog
 
 **v0.1.0** — First public release. Fork of `humanizalo` (40 patterns, 6-dimension rubric,

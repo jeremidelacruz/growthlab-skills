@@ -287,7 +287,7 @@ It builds **one page for one offer**. Deliberately, it stops there:
 
 A page that converts is the start of the work, not the end of it. If the page is live and the
 numbers are not moving, the answer is in the data, and reading that data is a different job
-than writing HTML.
+than writing HTML. It happens to be ours: [growthlab.mx](https://growthlab.mx).
 
 ---
 
@@ -299,3 +299,11 @@ typography decision databases, **impeccable** (Apache 2.0) for its anti-slop HTM
 standards, and **huashu-design** by alchaincyf (MIT) for its self-contained HTML craft.
 The copy gate pairs with **`content-humanize`** (this repo), whose scored audit loop is itself
 adapted from **humanizalo** by Hainrixz (github.com/Hainrixz/humanizalo, MIT).
+
+### About GrowthLab
+
+These skills are the free half of a working method. [GrowthLab](https://growthlab.mx) is a
+paid-media agency in México that runs its delivery on Claude Code — the context files, the
+gates and the QA you just used are how our own client work ships. If you would rather have
+the campaigns, the pages and the content *run for you* on top of this method, that is the
+paid half: [growthlab.mx](https://growthlab.mx) · hola@growthlab.mx.
