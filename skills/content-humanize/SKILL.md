@@ -44,6 +44,24 @@ see `references/worked-examples.md`):
 
 ---
 
+## The set
+
+This skill is one of five in the same repo. Two of them write a context file; three read it.
+
+`product-marketing-md` writes `product-marketing.md` (what you sell, to whom, why they buy).
+`design-md` writes `design.md` (how you look and how you sound). Those two files are read by
+`landing-md`, `social-calendar` and `content-humanize`.
+
+**You need none of them to run this one.** They are separate downloads from
+[github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills),
+and if this file is all you have, everything below still works.
+
+**You are here: `content-humanize`** — the copy gate. `landing-md` and `social-calendar` both
+route their copy through it before shipping; it reads `product-marketing.md` for voice when that
+file exists.
+
+---
+
 ## Before starting
 
 > **If you cannot ask** — running unattended, or inside someone else's workflow — do not stop at
@@ -353,6 +371,8 @@ GATE FAILED — <N> blocks below threshold · <N> hard-rule hits
 
 - `product-marketing-md` — writes the context file this gate reads its voice from
 - `design-md` — the visual half of the same context
+- `landing-md` — routes its page copy through this gate before the QA step
+- `social-calendar` — routes its captions through this gate at Step 6
 
 ---
 
