@@ -1,12 +1,7 @@
 ---
 name: landing-md
-description: >
-  Use when paid traffic needs somewhere to land and there is no page yet, or the existing
-  page does not match the ad. Also when a landing must be one self-contained file that can be
-  hosted anywhere, and must pass a pre-launch check before any money is spent on it.
-  Triggers on: "build my landing page", "landing for my campaign", "página de captación",
-  "landing de captación", "necesito una landing", "landing that matches my ad".
-  Self-contained: no other skills required.
+description: |
+  Use when paid traffic needs somewhere to land and there is no page yet, or the existing page does not match the ad. Also when a landing must be one self-contained file that can be hosted anywhere, and must pass a pre-launch check before any money is spent on it. Triggers on: "build my landing page", "landing for my campaign", "página de captación", "landing de captación", "necesito una landing", "landing that matches my ad". Self-contained: no other skills required.
 version: 0.2.0
 author: GrowthLab (growthlab.mx)
 license: MIT

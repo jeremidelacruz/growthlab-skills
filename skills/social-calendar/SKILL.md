@@ -1,12 +1,7 @@
 ---
 name: social-calendar
-description: >
-  Use when a business has to start posting and nothing is written yet, or when content
-  gets drafted one post at a time and the voice drifts. Also when someone has topics but no
-  calendar, or a calendar but no finished copy.
-  Triggers on: "plan my social content", "content calendar", "write my social posts",
-  "editorial calendar", "calendario de contenido", "planea mis publicaciones", "posts para redes".
-  Self-contained: no other skills required.
+description: |
+  Use when a business has to start posting and nothing is written yet, or when content gets drafted one post at a time and the voice drifts. Also when someone has topics but no calendar, or a calendar but no finished copy. Triggers on: "plan my social content", "content calendar", "write my social posts", "editorial calendar", "calendario de contenido", "planea mis publicaciones", "posts para redes". Self-contained: no other skills required.
 version: 1.0.0
 author: GrowthLab (growthlab.mx)
 license: MIT

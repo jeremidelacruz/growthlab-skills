@@ -1,13 +1,7 @@
 ---
 name: design-md
-description: >
-  Use when an LLM needs to respect a brand it has never seen — or when a deliverable came
-  back off-brand, colors were guessed, or a font was invented. Also when a brand identity lives
-  only in a PDF manual, a website, or someone's head, and needs to become rules a model can
-  check itself against.
-  Triggers on: "design.md", "brand manual to markdown", "make my brand guidelines AI-readable",
-  "extract brand colors and fonts", "design tokens", "manual de identidad", "tokens de marca".
-  Self-contained: no other skills required.
+description: |
+  Use when an LLM needs to respect a brand it has never seen — or when a deliverable came back off-brand, colors were guessed, or a font was invented. Also when a brand identity lives only in a PDF manual, a website, or someone's head, and needs to become rules a model can check itself against. Triggers on: "design.md", "brand manual to markdown", "make my brand guidelines AI-readable", "extract brand colors and fonts", "design tokens", "manual de identidad", "tokens de marca". Self-contained: no other skills required.
 version: 0.2.0
 author: GrowthLab (growthlab.mx)
 license: MIT

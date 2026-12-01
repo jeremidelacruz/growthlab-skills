@@ -1,13 +1,7 @@
 ---
 name: content-humanize
-description: >
-  Use when text a model drafted is about to be read by a customer, a prospect or an
-  audience — captions, ads, landing copy, emails, proposals, reports. Also when someone says
-  a text "sounds like AI", "sounds like ChatGPT", reads flat, or when a batch of copy needs to
-  hold one voice across every piece.
-  Triggers on: "humanize this copy", "make this sound human", "does this read like AI",
-  "suena a IA", "humaniza este texto", "quita las muletillas de IA", "copy gate".
-  Self-contained: no other skills required.
+description: |
+  Use when text a model drafted is about to be read by a customer, a prospect or an audience — captions, ads, landing copy, emails, proposals, reports. Also when someone says a text "sounds like AI", "sounds like ChatGPT", reads flat, or when a batch of copy needs to hold one voice across every piece. Triggers on: "humanize this copy", "make this sound human", "does this read like AI", "suena a IA", "humaniza este texto", "quita las muletillas de IA", "copy gate". Self-contained: no other skills required.
 version: 0.1.0
 author: GrowthLab (growthlab.mx)
 license: MIT

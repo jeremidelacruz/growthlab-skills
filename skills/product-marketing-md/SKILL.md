@@ -1,13 +1,7 @@
 ---
 name: product-marketing-md
-description: >
-  Use when an LLM is about to write ads, copy, emails or posts for a business and knows
-  nothing about it — or when someone says the output "sounds generic", "could be any company",
-  or "doesn't sound like us". Also when starting a new marketing project and wanting the
-  context written down once instead of re-explained every time.
-  Triggers on: "product-marketing.md", "marketing context", "set up context", "positioning",
-  "who is my ICP", "describe my product", "contexto de marketing", "quién es mi cliente ideal".
-  Self-contained: no other skills required.
+description: |
+  Use when an LLM is about to write ads, copy, emails or posts for a business and knows nothing about it — or when someone says the output "sounds generic", "could be any company", or "doesn't sound like us". Also when starting a new marketing project and wanting the context written down once instead of re-explained every time. Triggers on: "product-marketing.md", "marketing context", "set up context", "positioning", "who is my ICP", "describe my product", "contexto de marketing", "quién es mi cliente ideal". Self-contained: no other skills required.
 version: 0.1.0
 author: GrowthLab (growthlab.mx)
 license: MIT
