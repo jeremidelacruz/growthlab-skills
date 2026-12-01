@@ -21,19 +21,21 @@ We studied the ecosystem — hundreds of community skills and agents — and kep
 |---|---|
 | [`product-marketing-md`](skills/product-marketing-md/SKILL.md) | Turns scattered knowledge about your product and your customer into a `product-marketing.md` context file any LLM reads before it writes ads, copy, emails, or posts. Interviews you (or auto-drafts from your site/repo), captures verbatim customer language, and enforces one rule: no invented numbers. Self-contained, no dependencies. Pairs with `design-md`. |
 | [`design-md`](skills/design-md/SKILL.md) | Converts a brand identity source — PDF manuals + live sites (multi-viewport Playwright capture) + images — into a `design.md` rules file any LLM can read and verify itself against, plus an optional W3C DTCG `design-tokens.json`. Extracts exact hex values and the real embedded font names even from fully-vectorized PDFs. Self-contained, no dependencies. |
+| [`gtm-md`](skills/gtm-md/SKILL.md) | Builds a `gtm.md` go-to-market file from evidence, not opinions: the buyer's trigger in their own words, an ICP defined by signals, a one-sentence positioning, **one** primary channel (the one that already converted), two price tiers, LTV:CAC built bottom-up with every guess marked, this week's message test with its kill rule written in advance, scripts, a 90-day calendar at your real cadence and an assumptions register. Self-contained, no dependencies. Reads `product-marketing.md` if it exists. |
 | [`landing-md`](skills/landing-md/SKILL.md) | Builds a complete, self-contained landing page (one `index.html`) from your two context files: conversion copy with message match against your ad, your brand rules applied, hero image sourced, mobile-first build with the form in the first viewport, and a pre-launch QA gate. Self-contained, no dependencies. |
 | [`content-humanize`](skills/content-humanize/SKILL.md) | Rewrites AI-drafted text so it reads like a person wrote it: 40 machine-writing tells with a full Spanish library, five format profiles (social, ads, web, email, doc), a bundle pass that catches repetition across pieces, and `check_tells.py` — a runnable script that counts the tells in your copy so the score is evidence, not vibes. Self-contained, no dependencies. |
 | [`social-calendar`](skills/social-calendar/SKILL.md) | Turns two weeks, one channel and a few topics into finished content: four pillars, a dated calendar, and ready-to-publish copy for feed posts and carousels. One markdown file, nothing left as a prompt for later. A starter plan — no video, no scheduling, no analytics loop. Self-contained, no dependencies. |
 
 ### How they fit together
 
-Two of the five write a context file. The other three read it.
+Three of the six write a context file. The other three read them.
 
 ```
 product-marketing-md ──> product-marketing.md ─┐
                                                ├──> landing-md      (the page)
 design-md ─────────────> design.md ────────────┤──> social-calendar (two weeks) 
                                                └──> content-humanize   (any draft)
+gtm-md ────────────────> gtm.md               (who buys first, which channel, what you test this week)
 ```
 
 `product-marketing.md` is the **business** half of your AI context: what you sell, to whom, why
