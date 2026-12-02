@@ -54,7 +54,7 @@
 - **Positioning sentence:** For small dental clinics tired of chairs left empty, Turnito is the
   WhatsApp confirmation service that fills canceled slots on its own. Unlike calling patients one
   by one, it works at 7 a.m. before the receptionist arrives.
-- **One enemy:** the Monday calling list · **One promise:** fewer empty chairs per week
+- **What you replace:** the Monday calling list · **What they get:** fewer empty chairs per week
   (measured in the pilot, not promised as a number yet).
 
 ## 5. Channel

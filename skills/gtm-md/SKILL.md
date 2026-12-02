@@ -56,8 +56,8 @@ A model writes that plan because nobody told it the three things that decide a r
 
 ### The rules this skill runs on
 
-1. **The right message is the one the market already uses.** You find it in customers' own
-   words: calls, chats, reviews, search queries. You do not invent it in a workshop.
+1. **Your customer already wrote your message; your job is to find it.** It is in their own
+   words: calls, chats, reviews, search queries. Nobody invents it in a brainstorm.
    Positioning that starts from the product sounds like every competitor. Positioning that starts
    from what the customer does today, and where that fails them, does not. **Whoever writes the
    message has to know the customers firsthand**: talk to them yourself, do not read a summary.
@@ -73,8 +73,9 @@ A model writes that plan because nobody told it the three things that decide a r
    grow fastest right after they refocus on the buyer they did not plan for.
 4. **Order matters: pain → message → channel → scale.** Scaling a channel before the message is
    validated only makes the failure more expensive.
-5. **An ICP is defined by a signal, not by a size.** "Mid-size manufacturers in Mexico" does not
-   tell you who to write to this week. "Plants that just failed a quality audit" does.
+5. **An ICP names someone you can write to today.** "Dental clinics in Monterrey" is a market,
+   not a buyer. "Clinics that just lost a week of appointments to no-shows" is: the event tells
+   you who is looking now and why.
 6. **Do things that don't scale first; go mass only when something repeats.** Before an MVP, and
    right after it, the channel is you, one buyer at a time. Paul Graham's "Do Things that Don't
    Scale" calls it the "Collison installation": when someone agreed to try Stripe, the founders
@@ -352,8 +353,8 @@ it.
 ## 4. Positioning
 - **The customer after:** who they become with the product, in their words. This is what you sell; the product is how they get there.
 - **Alternatives:** [what they do today] → **Only we:** [capability] → **Which means:** [value, in their words]
-- **Positioning sentence:** For [ICP] who [trigger or pain], [product] is the [category] that [concrete promise]. Unlike [enemy: the alternative that fails them], [differentiator].
-- **One enemy:** [the current alternative and where it fails] · **One promise:** [a measurable result, not a feature list]
+- **Positioning sentence** (Geoffrey Moore's template): For [ICP] who [trigger or pain], [product] is the [category] that [concrete promise]. Unlike [enemy: the alternative that fails them], [differentiator].
+- **What you replace:** [the current alternative and where it fails] · **What they get:** [a measurable result, not a feature list]
 
 ## 5. Channel
 - **Motion:** [product-led | sales-led | hybrid] — why, in one line (who uses vs. who buys, ticket, does the product show its value alone?). If product-led: time to first value and activation metric.
@@ -408,7 +409,7 @@ it.
 - **Budget / volume:** [amount or number of sends]
 - **Kill rule (written before it runs):** [e.g. "stop at 14 days or US$X with zero conversions"]
 - **Measurement check:** [one real conversion pushed end to end before spending]
-- **The best signal:** the prospect repeats your value proposition back in their own words.
+- **No kill rule, no test:** a test without a stop condition written in advance is just spend.
 
 ## 9. Sales motion and lead handling
 - **Who answers new leads:** [person] · **target time to first contact:** [time]
@@ -495,6 +496,7 @@ Three habits keep it alive:
 process, checks and field notes are GrowthLab-original and MIT licensed.
 
 The ideas build on well-known public frameworks, which are credited here by name:
+- **Geoffrey Moore, *Crossing the Chasm*.** The positioning-statement template (section 4).
 - **April Dunford, *Obviously Awesome*.** Positioning that starts from the customer's competitive
   alternatives (section 4).
 - **Rob Fitzpatrick, *The Mom Test*.** Ask about past behavior, not about your idea, because

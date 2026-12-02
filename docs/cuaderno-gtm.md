@@ -102,7 +102,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 > Ahora la prueba de esta semana. Elige conmigo UNA: outbound en frío, anuncios A/B, landing falsa o pitch en vivo (puerta por puerta, llamadas). Si no he lanzado o casi no tengo ventas, prioriza lo que se hace a mano y no escala, y no metas dinero a anuncios hasta que algo se repita. Escribe: (1) dos variantes de mi propuesta de valor para el mismo ICP; (2) qué mido exactamente; (3) presupuesto o volumen, sin pasar de mi CAC máximo; (4) **la regla de corte, escrita antes de empezar**: cuándo paro y qué concluyo si falla; (5) cómo compruebo que la medición funciona antes de gastar.
 
-✅ **Al terminar tienes:** una prueba con fecha, métrica y regla de corte. **La mejor señal:** que el prospecto te repita tu propuesta de valor con sus propias palabras.
+✅ **Al terminar tienes:** una prueba con fecha, métrica y regla de corte. **Ojo:** una prueba sin regla de corte no es prueba, es gasto.
 
 ---
 
@@ -116,7 +116,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 ## Checklist de salida
 
-- [ ] Frase de posicionamiento, con un enemigo y una promesa
+- [ ] Frase de posicionamiento: qué reemplazas y qué resultado medible prometes
 - [ ] Canal principal (validado o candidato) y precios a probar
 - [ ] CAC máximo y runway en meses
 - [ ] Una prueba de mensaje para esta semana, con regla de corte

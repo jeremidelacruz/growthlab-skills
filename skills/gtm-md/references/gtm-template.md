@@ -48,7 +48,7 @@
 - **Positioning sentence:** For solo freelancers who just got paid late again, Acme is the
   invoicing app that gets the invoice out the day the work ends and chases the payment for you.
   Unlike a spreadsheet, it follows up on its own.
-- **One enemy:** the spreadsheet that never sends a reminder · **One promise:** invoices out the
+- **What you replace:** the spreadsheet that never sends a reminder · **What they get:** invoices out the
   same day.
 
 ## 5. Channel
