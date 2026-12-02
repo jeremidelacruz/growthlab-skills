@@ -41,7 +41,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 > /gtm-md Vamos por partes, como en el taller. Ahora solo la etapa y las palabras de mi cliente (secciones 1 y 2). La descripción de mi producto está en [ruta del archivo, o pégala aquí]. Esta es la evidencia de clientes, sin nombres ni teléfonos: [pégala]. Pregúntame una cosa a la vez y detente al terminar la sección 2.
 
 **Lab 2 · ICP y posicionamiento**
-> Sigue con las secciones 3 y 4: mi ICP por señales, mi buyer persona, el cliente después y tres versiones de mi frase de posicionamiento. Detente al terminar.
+> Sigue con las secciones 3 y 4: mi ICP con disparador, mi buyer persona, el cliente después y tres versiones de mi frase de posicionamiento. Detente al terminar.
 
 **Lab 3 · Canal, precio y números**
 > Sigue con las secciones 5, 6 y 7: forma de vender (product-led, sales-led o híbrido), canal, precios a probar, cómo convierto usuarios en dinero (quién paga, en qué momento y cuánto me cuesta cada usuario gratis), valor de vida, CAC máximo y runway. Si mi runway no alcanza para levantar, dímelo primero. Detente al terminar.
@@ -50,7 +50,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 > Sigue con la sección 8: mi prueba de mensaje de esta semana, con su regla de corte. Detente al terminar.
 
 **Lab 5 · El playbook**
-> Termina las secciones 9 a 13, corre los checks y guarda todo en `gtm.md` en esta carpeta. Dime qué checks quedaron abiertos.
+> Si ya tengo un GTM Playbook hecho antes, aquí está: [pégalo o escribe «no tengo»]. Úsalo de base y corrige lo que contradiga mi evidencia; dime qué cambió y por qué. Termina las secciones 9 a 13, corre los checks y guarda todo en `gtm.md` en esta carpeta. Dime qué checks quedaron abiertos.
 
 ✅ **Al terminar tienes:** `gtm.md` guardado en tu carpeta. Cualquier tarea futura (tu pitch, tus anuncios, tus correos) puede leerlo directo.
 
@@ -80,11 +80,9 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 > Ahora mi ICP. Pregúntame UNA cosa a la vez (máximo 4): quién fue mi último cliente (o la última persona que me dijo que tenía este problema) y qué le acababa de pasar; quién siente el dolor, quién decide y quién paga; y si alguien que no esperaba me compró o se interesó por su cuenta, y por qué.
 >
-> Luego escribe: (1) mi ICP **por señales**: quién es, qué evento lo dispara y dónde lo encuentro esta semana; (2) mi buyer persona: quién siente el dolor, quién decide y quién paga; (3) **el cliente después**: en quién se convierte con mi producto, no lo que hace mi producto; (4) tres versiones de mi frase de posicionamiento con esta forma: «Para [ICP] que [evento o dolor], [producto] es el [categoría] que [promesa concreta]. A diferencia de [enemigo: lo que usa hoy y le falla], [diferenciador]».
+> Luego escribe: (1) mi ICP **con disparador**: quién es, qué evento lo dispara y dónde lo encuentro esta semana; (2) mi buyer persona: quién siente el dolor, quién decide y quién paga; (3) **el cliente después**: en quién se convierte con mi producto, no lo que hace mi producto; (4) tres versiones de mi frase de posicionamiento con esta forma: «Para [quién] que [lo que le acaba de pasar], [producto] es [qué es] que [resultado que se puede medir]. A diferencia de [lo que usa hoy y le falla], [por qué tú sí]» (plantilla de Geoffrey Moore).
 
 ✅ **Al terminar tienes:** una frase de posicionamiento elegida (subráyala).
-
-**Trabajo por sector (7 min):** en parejas del mismo sector, cada uno lee su frase en voz alta. El otro contesta dos cosas: ¿qué vendes? y ¿a quién? Si no puede contestarlas, la frase todavía no está lista.
 
 ---
 
@@ -106,11 +104,13 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 ---
 
-## Lab 5 · Tu GTM Playbook (17 min)
+## Lab 5 · Tu gtm.md (22 min)
 
-> Con todo lo que trabajamos en esta conversación, escribe mi `gtm.md` completo en español de México. Antes, pregúntame UNA cosa a la vez solo lo que falte (máximo 3): cuántas horas a la semana puedo vender de verdad, quién contesta un lead nuevo y en cuánto tiempo, y el idioma de mis compradores. Si mi runway no alcanza para levantar, ponlo como alerta al principio del archivo. Incluye: (1) punto de partida y tracción separada por origen; (2) el comprador con sus palabras; (3) ICP por señales y buyer persona; (4) posicionamiento y «el cliente después»; (5) forma de vender (product-led, sales-led o híbrido), diagnóstico de producto contra mensaje y canal; (6) precios a probar y monetización (quién paga y cuándo); (7) valor de vida, CAC máximo y runway, con su estatus (verificado o hipótesis); (8) la prueba de esta semana con su regla de corte; (9) quién contesta los leads, preguntas de discovery y las 5 objeciones con su respuesta; (10) 3 correos en frío, 2 DMs y un guion de llamada con las palabras literales de mi cliente; (11) una semana de muestra y un calendario de 90 días a mi ritmo real, con una condición para pasar de un bloque al siguiente; (12) la tabla de supuestos con la pregunta que resuelve cada uno; (13) un resumen listo para mi pitch deck. No inventes cifras: lo que falte va como [SUPUESTO]. Si no cabe en una respuesta, divídelo y espera a que te diga «continúa».
+> Si ya generé un GTM Playbook antes (por ejemplo, en otra sesión), lo pego aquí: [pégalo o escribe «no tengo»]. Úsalo de base y corrige lo que contradiga las palabras de mi cliente o lo que trabajamos aquí; al final dime qué cambió y por qué.
+>
+> Con todo lo que trabajamos en esta conversación, escribe mi `gtm.md` completo en español de México. Antes, pregúntame UNA cosa a la vez solo lo que falte (máximo 3): cuántas horas a la semana puedo vender de verdad, quién contesta un lead nuevo y en cuánto tiempo, y el idioma de mis compradores. Si mi runway no alcanza para levantar, ponlo como alerta al principio del archivo. Incluye: (1) punto de partida y tracción separada por origen; (2) el comprador con sus palabras; (3) ICP con disparador y buyer persona; (4) posicionamiento y «el cliente después»; (5) forma de vender (product-led, sales-led o híbrido), diagnóstico de producto contra mensaje y canal; (6) precios a probar y monetización (quién paga y cuándo); (7) valor de vida, CAC máximo y runway, con su estatus (verificado o hipótesis); (8) la prueba de esta semana con su regla de corte; (9) quién contesta los leads, preguntas de discovery y las 5 objeciones con su respuesta; (10) 3 correos en frío, 2 DMs y un guion de llamada con las palabras literales de mi cliente; (11) una semana de muestra y un calendario de 90 días a mi ritmo real, con una condición para pasar de un bloque al siguiente; (12) la tabla de supuestos con la pregunta que resuelve cada uno; (13) un resumen listo para mi pitch deck. No inventes cifras: lo que falte va como [SUPUESTO]. Si no cabe en una respuesta, divídelo y espera a que te diga «continúa».
 
-✅ **Al terminar tienes:** tu `gtm.md`. **Guárdalo (cópialo a un documento): es tu plan para las próximas semanas.**
+✅ **Al terminar tienes:** tu `gtm.md`: tu playbook corregido con la evidencia de tus clientes. **Guárdalo (cópialo a un documento): es tu plan para las próximas semanas.**
 
 ---
 
