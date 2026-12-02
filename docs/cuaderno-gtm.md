@@ -1,13 +1,13 @@
 # Cuaderno · Tu GTM, hecho en la sala
 
-**Founder Bootcamp · Día 2 · Go-To-Market · Jeremi De La Cruz (GrowthLab)**
+**Taller Go-To-Market · Jeremi De La Cruz (GrowthLab)**
 
 **Reglas de la casa:**
 
 - «No sé» es mejor dato que un dato inventado. Si no sabes algo, dilo, y la IA lo marcará como supuesto.
 - **Cuida a tus clientes:** antes de pegar mensajes, borra nombres, teléfonos y correos. «Cliente A, dueña de una estética» basta. Tus números (banco, gasto) pueden ir en rangos.
 
-**Trae a la mano:** tu Build Spec de ayer + lo que tengas de clientes reales o potenciales (WhatsApps, correos, reseñas, notas de llamadas).
+**Trae a la mano:** la descripción de tu producto + lo que tengas de clientes reales o potenciales (WhatsApps, correos, reseñas, notas de llamadas).
 
 ---
 
@@ -17,7 +17,7 @@ Vas a usar la skill gratuita **`gtm-md`**: te entrevista, escribe tu `gtm.md` en
 
 ## Paso 0 · Instala la skill (2 min)
 
-Abre Claude Code en la carpeta de tu proyecto (la de ayer) y pega:
+Abre Claude Code en la carpeta de tu proyecto y pega:
 
 > Instala la skill gtm-md: descarga la carpeta `skills/gtm-md` del repositorio https://github.com/jeremidelacruz/growthlab-skills y cópiala completa en `~/.claude/skills/gtm-md`. Al terminar, confírmame que existen `SKILL.md` y la carpeta `references`.
 
@@ -38,7 +38,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 ## Los 5 labs con la skill
 
 **Lab 1 · Las palabras de tu cliente**
-> /gtm-md Vamos por partes, como en el taller. Ahora solo la etapa y las palabras de mi cliente (secciones 1 y 2). Mi Build Spec está en [ruta del archivo, o pégalo aquí]. Esta es la evidencia de clientes, sin nombres ni teléfonos: [pégala]. Pregúntame una cosa a la vez y detente al terminar la sección 2.
+> /gtm-md Vamos por partes, como en el taller. Ahora solo la etapa y las palabras de mi cliente (secciones 1 y 2). La descripción de mi producto está en [ruta del archivo, o pégala aquí]. Esta es la evidencia de clientes, sin nombres ni teléfonos: [pégala]. Pregúntame una cosa a la vez y detente al terminar la sección 2.
 
 **Lab 2 · ICP y posicionamiento**
 > Sigue con las secciones 3 y 4: mi ICP por señales, mi buyer persona, el cliente después y tres versiones de mi frase de posicionamiento. Detente al terminar.
@@ -52,7 +52,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 **Lab 5 · El playbook**
 > Termina las secciones 9 a 13, corre los checks y guarda todo en `gtm.md` en esta carpeta. Dime qué checks quedaron abiertos.
 
-✅ **Al terminar tienes:** `gtm.md` guardado en tu carpeta. Mañana el Pitch Deck Prompt lo puede leer directo.
+✅ **Al terminar tienes:** `gtm.md` guardado en tu carpeta. Cualquier tarea futura (tu pitch, tus anuncios, tus correos) puede leerlo directo.
 
 ---
 
@@ -66,7 +66,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 > Eres mi estratega de go-to-market. Vamos a construir mi `gtm.md` paso a paso en esta conversación. Regla dura en todo lo que hagamos: no inventes cifras ni afirmaciones; si falta un dato, márcalo como [SUPUESTO] y dime qué pregunta lo resolvería.
 >
-> Mi punto de partida. Este es mi Build Spec: [pega tu Build Spec]. Esta es la evidencia de clientes que tengo, sin nombres ni teléfonos: [pega mensajes, reseñas, notas; si no tienes, escribe «no tengo evidencia todavía»].
+> Mi punto de partida. Esta es la descripción de mi producto: [pégala]. Esta es la evidencia de clientes que tengo, sin nombres ni teléfonos: [pega mensajes, reseñas, notas; si no tienes, escribe «no tengo evidencia todavía»].
 >
 > Dime: (1) en qué etapa estoy: antes de lanzar, primeros clientes o segmento nuevo; (2) el problema **con las palabras literales** del cliente, entre comillas; (3) el **evento que dispara** la búsqueda de una solución; (4) qué usa hoy en lugar de mi producto; (5) las objeciones que aparecen. Si no hay evidencia, dímelo claro y dime a quién debería entrevistar esta semana.
 
@@ -110,7 +110,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 > Con todo lo que trabajamos en esta conversación, escribe mi `gtm.md` completo en español de México. Antes, pregúntame UNA cosa a la vez solo lo que falte (máximo 3): cuántas horas a la semana puedo vender de verdad, quién contesta un lead nuevo y en cuánto tiempo, y el idioma de mis compradores. Si mi runway no alcanza para levantar, ponlo como alerta al principio del archivo. Incluye: (1) punto de partida y tracción separada por origen; (2) el comprador con sus palabras; (3) ICP por señales y buyer persona; (4) posicionamiento y «el cliente después»; (5) forma de vender (product-led, sales-led o híbrido), diagnóstico de producto contra mensaje y canal; (6) precios a probar y monetización (quién paga y cuándo); (7) valor de vida, CAC máximo y runway, con su estatus (verificado o hipótesis); (8) la prueba de esta semana con su regla de corte; (9) quién contesta los leads, preguntas de discovery y las 5 objeciones con su respuesta; (10) 3 correos en frío, 2 DMs y un guion de llamada con las palabras literales de mi cliente; (11) una semana de muestra y un calendario de 90 días a mi ritmo real, con una condición para pasar de un bloque al siguiente; (12) la tabla de supuestos con la pregunta que resuelve cada uno; (13) un resumen listo para mi pitch deck. No inventes cifras: lo que falte va como [SUPUESTO]. Si no cabe en una respuesta, divídelo y espera a que te diga «continúa».
 
-✅ **Al terminar tienes:** tu `gtm.md`. **Guárdalo (cópialo a un documento): mañana es el insumo del Pitch Deck Prompt.**
+✅ **Al terminar tienes:** tu `gtm.md`. **Guárdalo (cópialo a un documento): es tu plan para las próximas semanas.**
 
 ---
 
@@ -120,7 +120,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 - [ ] Canal principal (validado o candidato) y precios a probar
 - [ ] CAC máximo y runway en meses
 - [ ] Una prueba de mensaje para esta semana, con regla de corte
-- [ ] `gtm.md` guardado para el Día 3
+- [ ] `gtm.md` guardado
 
 **¿Usas Claude Code?** La versión completa es la skill gratuita **`gtm-md`** de GrowthLab: te entrevista, escribe tu `gtm.md` y revisa con 22 checks que no haya números inventados. Está en [github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills).
 
