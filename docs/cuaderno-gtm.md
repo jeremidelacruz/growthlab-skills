@@ -2,14 +2,63 @@
 
 **Founder Bootcamp · Día 2 · Go-To-Market · Jeremi De La Cruz (GrowthLab)**
 
-**Cómo se usa:** abre **una sola conversación** en la IA que usaste ayer (Claude, ChatGPT o Gemini) y pega los prompts en orden, todos en esa misma conversación, para que la IA no pierda lo que ya le contaste. Donde veas `[corchetes]`, pon lo tuyo. Si una respuesta se corta a la mitad, escribe **«continúa»**.
-
 **Reglas de la casa:**
 
 - «No sé» es mejor dato que un dato inventado. Si no sabes algo, dilo, y la IA lo marcará como supuesto.
 - **Cuida a tus clientes:** antes de pegar mensajes, borra nombres, teléfonos y correos. «Cliente A, dueña de una estética» basta. Tus números (banco, gasto) pueden ir en rangos.
 
 **Trae a la mano:** tu Build Spec de ayer + lo que tengas de clientes reales o potenciales (WhatsApps, correos, reseñas, notas de llamadas).
+
+---
+
+# Ruta A · Con Claude Code (recomendada)
+
+Vas a usar la skill gratuita **`gtm-md`**: te entrevista, escribe tu `gtm.md` en tu carpeta y lo revisa con 21 checks para que no haya números inventados. Cada lab es un tramo de la skill.
+
+## Paso 0 · Instala la skill (2 min)
+
+Abre Claude Code en la carpeta de tu proyecto (la de ayer) y pega:
+
+> Instala la skill gtm-md: descarga la carpeta `skills/gtm-md` del repositorio https://github.com/jeremidelacruz/growthlab-skills y cópiala completa en `~/.claude/skills/gtm-md`. Al terminar, confírmame que existen `SKILL.md` y la carpeta `references`.
+
+Si no aparece al escribir `/gtm-md`, cierra y vuelve a abrir Claude Code.
+
+**Si prefieres hacerlo tú en la terminal:**
+
+Mac o Linux:
+```
+git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills /tmp/gls && mkdir -p ~/.claude/skills && cp -r /tmp/gls/skills/gtm-md ~/.claude/skills/
+```
+
+Windows (PowerShell):
+```
+git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEMP\gls"; New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null; Copy-Item -Recurse -Force "$env:TEMP\gls\skills\gtm-md" "$HOME\.claude\skills\"
+```
+
+## Los 5 labs con la skill
+
+**Lab 1 · Las palabras de tu cliente**
+> /gtm-md Vamos por partes, como en el taller. Ahora solo la etapa y las palabras de mi cliente (secciones 1 y 2). Mi Build Spec está en [ruta del archivo, o pégalo aquí]. Esta es la evidencia de clientes, sin nombres ni teléfonos: [pégala]. Pregúntame una cosa a la vez y detente al terminar la sección 2.
+
+**Lab 2 · ICP y posicionamiento**
+> Sigue con las secciones 3 y 4: mi ICP por señales, mi buyer persona, el cliente después y tres versiones de mi frase de posicionamiento. Detente al terminar.
+
+**Lab 3 · Canal, precio y números**
+> Sigue con las secciones 5, 6 y 7: forma de vender (product-led, sales-led o híbrido), canal, precios a probar, valor de vida, CAC máximo y runway. Si mi runway no alcanza para levantar, dímelo primero. Detente al terminar.
+
+**Lab 4 · La prueba de esta semana**
+> Sigue con la sección 8: mi prueba de mensaje de esta semana, con su regla de corte. Detente al terminar.
+
+**Lab 5 · El playbook**
+> Termina las secciones 9 a 13, corre los checks y guarda todo en `gtm.md` en esta carpeta. Dime qué checks quedaron abiertos.
+
+✅ **Al terminar tienes:** `gtm.md` guardado en tu carpeta. Mañana el Pitch Deck Prompt lo puede leer directo.
+
+---
+
+# Ruta B · En cualquier chat (ChatGPT, Gemini o Claude.ai)
+
+**Cómo se usa:** abre **una sola conversación** y pega los prompts en orden, todos en esa misma conversación, para que la IA no pierda lo que ya le contaste. Donde veas `[corchetes]`, pon lo tuyo. Si una respuesta se corta a la mitad, escribe **«continúa»**.
 
 ---
 
