@@ -38,7 +38,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 ## Los 5 labs con la skill
 
 **Lab 1 · Las palabras de tu cliente**
-> /gtm-md Vamos por partes, como en el taller. Ahora solo la etapa y las palabras de mi cliente (secciones 1 y 2). La descripción de mi producto está en [ruta del archivo, o pégala aquí]. Esta es la evidencia de clientes, sin nombres ni teléfonos: [pégala]. Pregúntame una cosa a la vez y detente al terminar la sección 2.
+> /gtm-md Vamos por partes, como en el taller. Ahora solo la etapa y las palabras de mi cliente (secciones 1 y 2). La descripción de mi producto está en [ruta del archivo, o pégala aquí]. Esta es la evidencia de clientes, sin nombres ni teléfonos: [pégala]. Si ya tengo un GTM Playbook u otro plan, aquí está: [pégalo o escribe «no tengo»]; no me repitas lo que ya contesté ahí. Pregúntame una cosa a la vez y detente al terminar la sección 2.
 
 **Lab 2 · ICP y posicionamiento**
 > Sigue con las secciones 3 y 4: mi ICP con disparador, mi buyer persona, el cliente después y tres versiones de mi frase de posicionamiento. Detente al terminar.
@@ -47,10 +47,10 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 > Sigue con las secciones 5, 6 y 7: forma de vender (product-led, sales-led o híbrido), canal, precios a probar, cómo convierto usuarios en dinero (quién paga, en qué momento y cuánto me cuesta cada usuario gratis), valor de vida, CAC máximo y runway. Si mi runway no alcanza para levantar, dímelo primero. Detente al terminar.
 
 **Lab 4 · La prueba de esta semana**
-> Sigue con la sección 8: mi prueba de mensaje de esta semana, con su regla de corte. Detente al terminar.
+> Sigue con la sección 8: mi prueba de mensaje de esta semana, con su regla de corte. Si ya tengo correos o DMs escritos, usa dos como variantes en lugar de escribir nuevos. Detente al terminar.
 
 **Lab 5 · El playbook**
-> Si ya tengo un GTM Playbook hecho antes, aquí está: [pégalo o escribe «no tengo»]. Úsalo de base y corrige lo que contradiga mi evidencia; dime qué cambió y por qué. Termina las secciones 9 a 13, corre los checks y guarda todo en `gtm.md` en esta carpeta. Dime qué checks quedaron abiertos.
+> Si te pasé un GTM Playbook en el Lab 1, úsalo de base y corrige lo que contradiga mi evidencia; dime qué cambió y por qué. Termina las secciones 9 a 13, corre los checks y guarda todo en `gtm.md` en esta carpeta. Dime qué checks quedaron abiertos.
 
 ✅ **Al terminar tienes:** `gtm.md` guardado en tu carpeta. Cualquier tarea futura (tu pitch, tus anuncios, tus correos) puede leerlo directo.
 
@@ -58,13 +58,13 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 # Ruta B · En cualquier chat (ChatGPT, Gemini o Claude.ai)
 
-**Cómo se usa:** abre **una sola conversación** y pega los prompts en orden, todos en esa misma conversación, para que la IA no pierda lo que ya le contaste. Donde veas `[corchetes]`, pon lo tuyo. Si una respuesta se corta a la mitad, escribe **«continúa»**.
+**Cómo se usa:** abre **una sola conversación** y pega los prompts en orden, todos en esa misma conversación, para que la IA no pierda lo que ya le contaste. Donde veas `[corchetes]`, pon lo tuyo. Si una respuesta se corta a la mitad, escribe **«continúa»**. **Si ya corriste otro prompt de GTM** (por ejemplo, un GTM Playbook), sigue en **esa misma conversación**: la IA ya tiene tus respuestas y no te las vuelve a pedir.
 
 ---
 
 ## Lab 1 · Las palabras de tu cliente (14 min)
 
-> Eres mi estratega de go-to-market. Vamos a construir mi `gtm.md` paso a paso en esta conversación. Regla dura en todo lo que hagamos: no inventes cifras ni afirmaciones; si falta un dato, márcalo como [SUPUESTO] y dime qué pregunta lo resolvería.
+> Eres mi estratega de go-to-market. Vamos a construir mi `gtm.md` paso a paso en esta conversación. Regla dura en todo lo que hagamos: no inventes cifras ni afirmaciones; si falta un dato, márcalo como [SUPUESTO] y dime qué pregunta lo resolvería. Si en esta conversación ya hay un plan o playbook de GTM, úsalo: no me repitas preguntas que ya contesté y enfócate en contrastarlo con la evidencia de mis clientes.
 >
 > Mi punto de partida. Esta es la descripción de mi producto: [pégala]. Esta es la evidencia de clientes que tengo, sin nombres ni teléfonos: [pega mensajes, reseñas, notas; si no tienes, escribe «no tengo evidencia todavía»].
 >
@@ -98,7 +98,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 ## Lab 4 · Tu prueba de mensaje de esta semana (12 min)
 
-> Ahora la prueba de esta semana. Elige conmigo UNA: outbound en frío, anuncios A/B, landing falsa o pitch en vivo (puerta por puerta, llamadas). Si no he lanzado o casi no tengo ventas, prioriza lo que se hace a mano y no escala, y no metas dinero a anuncios hasta que algo se repita. Escribe: (1) dos variantes de mi propuesta de valor para el mismo ICP; (2) qué mido exactamente; (3) presupuesto o volumen, sin pasar de mi CAC máximo; (4) **la regla de corte, escrita antes de empezar**: cuándo paro y qué concluyo si falla; (5) cómo compruebo que la medición funciona antes de gastar.
+> Ahora la prueba de esta semana. Elige conmigo UNA: outbound en frío, anuncios A/B, landing falsa o pitch en vivo (puerta por puerta, llamadas). Si no he lanzado o casi no tengo ventas, prioriza lo que se hace a mano y no escala, y no metas dinero a anuncios hasta que algo se repita. Escribe: (1) dos variantes de mi propuesta de valor para el mismo ICP (si ya tengo correos o DMs escritos, toma dos de ellos como variantes); (2) qué mido exactamente; (3) presupuesto o volumen, sin pasar de mi CAC máximo; (4) **la regla de corte, escrita antes de empezar**: cuándo paro y qué concluyo si falla; (5) cómo compruebo que la medición funciona antes de gastar.
 
 ✅ **Al terminar tienes:** una prueba con fecha, métrica y regla de corte. **Ojo:** una prueba sin regla de corte no es prueba, es gasto.
 
@@ -106,7 +106,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 ## Lab 5 · Tu gtm.md (22 min)
 
-> Si ya generé un GTM Playbook antes (por ejemplo, en otra sesión), lo pego aquí: [pégalo o escribe «no tengo»]. Úsalo de base y corrige lo que contradiga las palabras de mi cliente o lo que trabajamos aquí; al final dime qué cambió y por qué.
+> Si en esta conversación ya hay un GTM Playbook, o lo pego aquí: [pégalo o escribe «no tengo»], úsalo de base y corrige lo que contradiga las palabras de mi cliente o lo que trabajamos aquí; al final dime qué cambió y por qué.
 >
 > Con todo lo que trabajamos en esta conversación, escribe mi `gtm.md` completo en español de México. Antes, pregúntame UNA cosa a la vez solo lo que falte (máximo 3): cuántas horas a la semana puedo vender de verdad, quién contesta un lead nuevo y en cuánto tiempo, y el idioma de mis compradores. Si mi runway no alcanza para levantar, ponlo como alerta al principio del archivo. Incluye: (1) punto de partida y tracción separada por origen; (2) el comprador con sus palabras; (3) ICP con disparador y buyer persona; (4) posicionamiento y «el cliente después»; (5) forma de vender (product-led, sales-led o híbrido), diagnóstico de producto contra mensaje y canal; (6) precios a probar y monetización (quién paga y cuándo); (7) valor de vida, CAC máximo y runway, con su estatus (verificado o hipótesis); (8) la prueba de esta semana con su regla de corte; (9) quién contesta los leads, preguntas de discovery y las 5 objeciones con su respuesta; (10) 3 correos en frío, 2 DMs y un guion de llamada con las palabras literales de mi cliente; (11) una semana de muestra y un calendario de 90 días a mi ritmo real, con una condición para pasar de un bloque al siguiente; (12) la tabla de supuestos con la pregunta que resuelve cada uno; (13) un resumen listo para mi pitch deck. No inventes cifras: lo que falte va como [SUPUESTO]. Si no cabe en una respuesta, divídelo y espera a que te diga «continúa».
 
