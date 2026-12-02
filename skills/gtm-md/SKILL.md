@@ -130,6 +130,14 @@ A model writes that plan because nobody told it the three things that decide a r
    its own. Sales-led fits a high ticket, several people who decide, or a product that needs
    setup. Many companies end up hybrid: self-serve to get in, a person for bigger accounts. The
    motion decides which channels and metrics make sense, so it is chosen before the channel.
+15. **Write down step 2: how users become money.** In the *South Park* episode "Gnomes" (1998),
+   the underpants gnomes have a business plan: step 1, collect underpants; step 2, a question
+   mark; step 3, profit. Many startups have the same plan: lots of users, no answer for step 2.
+   Free users are not free: each one costs infrastructure, support and time. So the plan has to
+   say **who pays, at what moment they decide to pay, what stays free and what it costs to serve
+   a free user**. Count that cost as part of acquiring the paying ones: what you spend on free
+   users ÷ the ones who convert to paid is part of your CAC. If step 2 cannot be written, there is
+   no business model yet. There is a cost.
 
 > **Field notes from our own agency** (these are why rules 7 and 10 exist):
 > - We published **117 social pieces in two months and they sent 0 visits** to our site. The
@@ -363,6 +371,7 @@ it.
 | [A] | | | [sourced or `[ASSUMED — to test]`] | [per seat / per use / per outcome / per unit] |
 | [B] | | | [sourced or `[ASSUMED — to test]`] | |
 - **Rule:** test more than one price point, or state why a single price is deliberate; "cheapest" is never the positioning.
+- **Monetization (step 2):** who pays [user / company / third party] · the moment they decide to pay [the value or limit that triggers it] · what stays free · cost to serve one free user per month [sourced or `[ASSUMED]`] · free-to-paid conversion [sourced or `[ASSUMED]`]. Cost of free users ÷ paid conversions is added to CAC in section 7.
 
 ## 7. Unit economics (bottom-up)
 - **How they buy:** [subscription | repeat purchase | one-off]
@@ -442,6 +451,7 @@ State the result of each check; don't just say "done".
 | **Primary channel is earned** | The primary channel is called "validated" without a paying customer or pre-sale behind it (pre-launch: it must be labeled `candidate`) |
 | **Motion and diagnosis are stated** | Section 5 has no motion (product-led, sales-led, hybrid), or the plan adds GTM spend while the evidence says customers buy and leave (a product problem) |
 | **Channels are judged by their job** | A conversation channel is graded on clicks, or a demand-capture channel on likes |
+| **Step 2 is written** | Section 6 does not say who pays and at what moment, or a plan with free users ignores what they cost |
 | **Price is tested, not invented** | Section 6 has a single price with no stated reason, "cheapest" as the differentiator, or a second option invented without an `[ASSUMED]` mark |
 | **Ratio is honest** | LTV:CAC is shown as fact while any of its inputs is assumed, or a subscription formula is used for a business that does not sell by subscription |
 | **Customer data is anonymized** | Names, phone numbers or emails of customers appear in the file |
@@ -497,6 +507,8 @@ The ideas build on well-known public frameworks, which are credited here by name
   mass channels; the Stripe "Collison installation" (rule 6).
 - **Mane 'n Tail.** A public example of the real market differing from the planned one (rule 3).
   Sources: Marketing Week ("The Mane Attraction") and the brand's own history page.
+- **South Park, "Gnomes" (1998).** The underpants gnomes' three-step plan, used only as a
+  reference to the missing step 2 (rule 15).
 - **Blake Bartlett, OpenView (2016).** Coined "product-led growth" (rule 14).
 - **Winning by Design.** The idea of judging a GTM system by its math and its repeatability
   before scaling it (sections 7 and 11).

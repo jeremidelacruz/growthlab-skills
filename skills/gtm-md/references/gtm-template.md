@@ -71,6 +71,9 @@
 |---|---|---|---|---|
 | Solo | Up to 5 invoices/month | Invoices + automatic reminders | $6/mo `[ASSUMED — new tier]` | invoices sent |
 | Pro | Unlimited | + payment reconciliation | $12/mo (source: pricing page) | — |
+- **Monetization (step 2):** no free plan; a 14-day trial, then the freelancer pays. They decide
+  to pay when the first automatic reminder gets them paid (customer DMs). Cost of a trial user:
+  ~$0.40 `[ASSUMED — hosting estimate]`.
 - The new Solo tier answers the most frequent objection ("only 3 invoices a month").
 
 ## 7. Unit economics (bottom-up)

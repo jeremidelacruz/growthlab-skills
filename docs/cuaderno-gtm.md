@@ -13,7 +13,7 @@
 
 # Ruta A · Con Claude Code (recomendada)
 
-Vas a usar la skill gratuita **`gtm-md`**: te entrevista, escribe tu `gtm.md` en tu carpeta y lo revisa con 21 checks para que no haya números inventados. Cada lab es un tramo de la skill.
+Vas a usar la skill gratuita **`gtm-md`**: te entrevista, escribe tu `gtm.md` en tu carpeta y lo revisa con 22 checks para que no haya números inventados. Cada lab es un tramo de la skill.
 
 ## Paso 0 · Instala la skill (2 min)
 
@@ -44,7 +44,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 > Sigue con las secciones 3 y 4: mi ICP por señales, mi buyer persona, el cliente después y tres versiones de mi frase de posicionamiento. Detente al terminar.
 
 **Lab 3 · Canal, precio y números**
-> Sigue con las secciones 5, 6 y 7: forma de vender (product-led, sales-led o híbrido), canal, precios a probar, valor de vida, CAC máximo y runway. Si mi runway no alcanza para levantar, dímelo primero. Detente al terminar.
+> Sigue con las secciones 5, 6 y 7: forma de vender (product-led, sales-led o híbrido), canal, precios a probar, cómo convierto usuarios en dinero (quién paga, en qué momento y cuánto me cuesta cada usuario gratis), valor de vida, CAC máximo y runway. Si mi runway no alcanza para levantar, dímelo primero. Detente al terminar.
 
 **Lab 4 · La prueba de esta semana**
 > Sigue con la sección 8: mi prueba de mensaje de esta semana, con su regla de corte. Detente al terminar.
@@ -92,7 +92,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 > Ahora canal y números. Pregúntame UNA cosa a la vez, solo lo que todavía no sepas: de dónde vino cada cliente que me ha pagado (o, si no he lanzado, dónde encontré a la gente con la que hablé); cuántos me compraron por su cuenta, cuántos vienen de mi familia, amigos o red, y cuántos fueron venta forzada; cuánto cobro o pienso cobrar, cuánto me cuesta entregar y cómo me compran (cada mes, varias veces al año o una sola vez); cuánto tengo en el banco, cuánto gasto al mes, cuándo pienso levantar y cuánto creo que tarda levantar (acepto rangos).
 >
-> Luego escribe: (0) mi **forma de vender**: product-led (el producto se prueba y se vende solo: prueba gratis, freemium, autoservicio), sales-led (una persona acompaña la venta) o híbrido, y por qué; y si hay datos, qué dicen: si me compran y se van es un problema de producto, si lo usan y lo aman pero casi nadie compra es un problema de mensaje; (1) mi **canal principal**: si ya vendí, el que ya me dio un cliente de pago; si no, el canal **candidato** donde encuentro a mi comprador en su momento de dolor, a mano, esta semana; los demás son experimentos; (2) los precios que voy a **probar** (dos opciones si tiene sentido); (3) mi valor de vida del cliente según cómo me compran: suscripción = ticket × margen × meses; recompra = ticket × margen × compras al año × años; compra única = ticket × margen; y mi **CAC máximo** (ese valor ÷ 3), marcando qué datos son supuestos; (4) mi **runway** en meses y cuánto me queda cuando empiece a levantar: si es menos de lo que tarda levantar, dímelo primero que nada; (5) mi tracción separada por origen.
+> Luego escribe: (0) mi **forma de vender**: product-led (el producto se prueba y se vende solo: prueba gratis, freemium, autoservicio), sales-led (una persona acompaña la venta) o híbrido, y por qué; y si hay datos, qué dicen: si me compran y se van es un problema de producto, si lo usan y lo aman pero casi nadie compra es un problema de mensaje; (1) mi **canal principal**: si ya vendí, el que ya me dio un cliente de pago; si no, el canal **candidato** donde encuentro a mi comprador en su momento de dolor, a mano, esta semana; los demás son experimentos; (2) los precios que voy a **probar** (dos opciones si tiene sentido) y **mi paso 2: cómo convierto usuarios en dinero**: quién paga, en qué momento decide pagar, qué se queda gratis y cuánto me cuesta cada usuario gratis (ese costo cuenta en mi CAC); (3) mi valor de vida del cliente según cómo me compran: suscripción = ticket × margen × meses; recompra = ticket × margen × compras al año × años; compra única = ticket × margen; y mi **CAC máximo** (ese valor ÷ 3), marcando qué datos son supuestos; (4) mi **runway** en meses y cuánto me queda cuando empiece a levantar: si es menos de lo que tarda levantar, dímelo primero que nada; (5) mi tracción separada por origen.
 
 ✅ **Al terminar tienes:** canal principal, precios a probar, tu CAC máximo y tu runway. **El número más útil hoy es el CAC máximo:** es lo más que puedes gastar para conseguir un cliente.
 
@@ -108,7 +108,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 
 ## Lab 5 · Tu GTM Playbook (17 min)
 
-> Con todo lo que trabajamos en esta conversación, escribe mi `gtm.md` completo en español de México. Antes, pregúntame UNA cosa a la vez solo lo que falte (máximo 3): cuántas horas a la semana puedo vender de verdad, quién contesta un lead nuevo y en cuánto tiempo, y el idioma de mis compradores. Si mi runway no alcanza para levantar, ponlo como alerta al principio del archivo. Incluye: (1) punto de partida y tracción separada por origen; (2) el comprador con sus palabras; (3) ICP por señales y buyer persona; (4) posicionamiento y «el cliente después»; (5) forma de vender (product-led, sales-led o híbrido), diagnóstico de producto contra mensaje y canal; (6) precios a probar; (7) valor de vida, CAC máximo y runway, con su estatus (verificado o hipótesis); (8) la prueba de esta semana con su regla de corte; (9) quién contesta los leads, preguntas de discovery y las 5 objeciones con su respuesta; (10) 3 correos en frío, 2 DMs y un guion de llamada con las palabras literales de mi cliente; (11) una semana de muestra y un calendario de 90 días a mi ritmo real, con una condición para pasar de un bloque al siguiente; (12) la tabla de supuestos con la pregunta que resuelve cada uno; (13) un resumen listo para mi pitch deck. No inventes cifras: lo que falte va como [SUPUESTO]. Si no cabe en una respuesta, divídelo y espera a que te diga «continúa».
+> Con todo lo que trabajamos en esta conversación, escribe mi `gtm.md` completo en español de México. Antes, pregúntame UNA cosa a la vez solo lo que falte (máximo 3): cuántas horas a la semana puedo vender de verdad, quién contesta un lead nuevo y en cuánto tiempo, y el idioma de mis compradores. Si mi runway no alcanza para levantar, ponlo como alerta al principio del archivo. Incluye: (1) punto de partida y tracción separada por origen; (2) el comprador con sus palabras; (3) ICP por señales y buyer persona; (4) posicionamiento y «el cliente después»; (5) forma de vender (product-led, sales-led o híbrido), diagnóstico de producto contra mensaje y canal; (6) precios a probar y monetización (quién paga y cuándo); (7) valor de vida, CAC máximo y runway, con su estatus (verificado o hipótesis); (8) la prueba de esta semana con su regla de corte; (9) quién contesta los leads, preguntas de discovery y las 5 objeciones con su respuesta; (10) 3 correos en frío, 2 DMs y un guion de llamada con las palabras literales de mi cliente; (11) una semana de muestra y un calendario de 90 días a mi ritmo real, con una condición para pasar de un bloque al siguiente; (12) la tabla de supuestos con la pregunta que resuelve cada uno; (13) un resumen listo para mi pitch deck. No inventes cifras: lo que falte va como [SUPUESTO]. Si no cabe en una respuesta, divídelo y espera a que te diga «continúa».
 
 ✅ **Al terminar tienes:** tu `gtm.md`. **Guárdalo (cópialo a un documento): mañana es el insumo del Pitch Deck Prompt.**
 
@@ -122,7 +122,7 @@ git clone --depth 1 https://github.com/jeremidelacruz/growthlab-skills "$env:TEM
 - [ ] Una prueba de mensaje para esta semana, con regla de corte
 - [ ] `gtm.md` guardado para el Día 3
 
-**¿Usas Claude Code?** La versión completa es la skill gratuita **`gtm-md`** de GrowthLab: te entrevista, escribe tu `gtm.md` y revisa con 21 checks que no haya números inventados. Está en [github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills).
+**¿Usas Claude Code?** La versión completa es la skill gratuita **`gtm-md`** de GrowthLab: te entrevista, escribe tu `gtm.md` y revisa con 22 checks que no haya números inventados. Está en [github.com/jeremidelacruz/growthlab-skills](https://github.com/jeremidelacruz/growthlab-skills).
 
 ---
 

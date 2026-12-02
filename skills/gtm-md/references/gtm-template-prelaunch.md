@@ -76,6 +76,9 @@
 |---|---|---|---|---|
 | Consultorio | 1 chair | Confirmations + auto-reschedule | `[ASSUMED]` test at $790 MXN/mo | per chair |
 | Clínica | 2–3 chairs | + weekly no-show report | `[ASSUMED]` test at $1,490 MXN/mo | per chair |
+- **Monetization (step 2):** the clinic owner pays; no free plan. They decide to pay when the
+  pilot shows a filled slot that would have stayed empty `[ASSUMED]`. Free pilots cost WhatsApp
+  API messages and founder time; that cost is counted in CAC.
 - **The pre-sale is the price test:** a 50 % deposit for the first month of the pilot.
 
 ## 7. Unit economics (hypothesis)
